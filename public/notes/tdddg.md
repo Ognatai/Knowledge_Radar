@@ -6,13 +6,14 @@ jurisdiction: DE
 instrument: national-law
 status: in-force
 official_reference: BGBl. I 2021, 1982
-consolidated_version: 2026-03-10
+consolidated_version: 2026-12-03
 aliases:
 - TDDDG
 - TTDSG
 - Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz
 sources:
 - https://www.gesetze-im-internet.de/ttdsg/
+- https://www.recht.bund.de/eli/bund/bgbl-1/2026/364
 ---
 
 ## EN
@@ -142,7 +143,7 @@ Requires providers of number-based interpersonal telecommunications services to 
 
 #### § 19 — Technical and Organisational Measures
 
-Requires providers of digital services to take technical and organisational measures so that users can end the service at any time and use it protected against third parties, and to allow anonymous or pseudonymous use where possible.
+Requires providers of digital services to take technical and organisational measures so that users can end the service at any time and use it protected against third parties, and to allow anonymous or pseudonymous use where possible. If a provider learns of a disruption originating from a user's use of its service, it must notify the user without delay where it knows them, point them to technical means for detecting and removing it and pass on the BSI's information; it may redirect the relevant traffic for this purpose (§ 19(5)). It must also notify users of concrete IT security threats reported to it by the BSI (§ 19(6)).
 
 #### § 20 — Processing of Personal Data of Minors
 
@@ -262,6 +263,10 @@ Makes the Federal Network Agency the supervisory authority for Part 2 where the 
 
 - [TDDDG on gesetze-im-internet.de (German)](https://www.gesetze-im-internet.de/ttdsg/)
 
+### Updates
+
+#### 2026-12-04 — Notifying users of disruptions and threats
+With the Act to Strengthen Cybersecurity ([BGBl. 2026 I Nr. 364](https://www.recht.bund.de/eli/bund/bgbl-1/2026/364), Art. 4), in force since 3 December 2026, providers of digital services must notify known users without delay of disruptions originating from their use of a service and of concrete threats reported by the BSI, and pass on the BSI's information for detecting and removing them; to reach the user, they may redirect the traffic concerned (§ 19(5), (6)). The same act extends the BSI's powers over digital service providers in the [[bsig|BSI Act]] (unofficial translation of the German text).
 ## DE
 
 > **Wichtiger Hinweis:** Diese Seite ist eine LLM-generierte Zusammenfassung. Sie kann unvollständig, veraltet oder falsch sein. Sie ist keine Rechtsberatung und entfaltet keine rechtliche Wirkung; verbindlich ist allein der im Bundesgesetzblatt veröffentlichte Text.
@@ -389,7 +394,7 @@ Regelt die Pflicht des Anbieters eines nummerngebundenen interpersonellen Teleko
 
 #### § 19 – Technische und organisatorische Vorkehrungen
 
-Verpflichtet Anbieter digitaler Dienste zu technischen und organisatorischen Vorkehrungen, damit Nutzer den Dienst jederzeit beenden und geschützt vor Kenntnisnahme Dritter nutzen können, und soweit möglich zur anonymen oder pseudonymen Nutzung.
+Verpflichtet Anbieter digitaler Dienste zu technischen und organisatorischen Vorkehrungen, damit Nutzer den Dienst jederzeit beenden und geschützt vor Kenntnisnahme Dritter nutzen können, und soweit möglich zur anonymen oder pseudonymen Nutzung. Wird dem Anbieter eine Störung bekannt, die von der Nutzung eines seiner Dienste durch einen Nutzer ausgeht, muss er den Nutzer, soweit bekannt, unverzüglich benachrichtigen, auf technische Mittel zur Erkennung und Beseitigung hinweisen und Informationen des BSI weiterleiten; dafür darf er den betreffenden Datenverkehr umleiten (§ 19 Abs. 5). Über konkrete Gefahren, die ihm das BSI mitteilt, muss er die Nutzer ebenfalls benachrichtigen (§ 19 Abs. 6).
 
 #### § 20 – Verarbeitung personenbezogener Daten Minderjähriger
 
@@ -508,3 +513,8 @@ Regelt die Zuständigkeit der Bundesnetzagentur als Aufsichtsbehörde für die E
 ### Amtliche Quellen
 
 - [TDDDG auf gesetze-im-internet.de](https://www.gesetze-im-internet.de/ttdsg/)
+
+### Aktualisierungen
+
+#### 2026-12-04 — Benachrichtigung über Störungen und Gefahren
+Mit dem Gesetz zur Stärkung der Cybersicherheit ([BGBl. 2026 I Nr. 364](https://www.recht.bund.de/eli/bund/bgbl-1/2026/364), Art. 4), seit dem 3. Dezember 2026 in Kraft, müssen Anbieter digitaler Dienste bekannte Nutzer unverzüglich über Störungen, die von deren Nutzung eines Dienstes ausgehen, und über vom BSI mitgeteilte konkrete Gefahren benachrichtigen und die Informationen des BSI zur Erkennung und Beseitigung weiterleiten; um den Nutzer zu erreichen, dürfen sie den betreffenden Datenverkehr umleiten (§ 19 Abs. 5, 6). Dasselbe Gesetz erweitert im [[bsig|BSI-Gesetz]] die Befugnisse des BSI gegenüber Anbietern digitaler Dienste.

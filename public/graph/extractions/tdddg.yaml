@@ -1,5 +1,5 @@
 version: 1
-note_sha256: "84d21d3b46b112df226c681c42c6c09b97e8da176d0e3342e3cde3bc9cc0b095"
+note_sha256: "5739cc2b5b3214bb0ee0aa564e48d1a072aa3b6de0ef970c0cf9e7adbaa27c14"
 extracted_by: claude (hand-labelled gold standard)
 discusses: [eprivacy-directive, secrecy-of-telecommunications, cookie-consent, gdpr, bdsg, bfdi, federal-network-agency, digitale-dienste-gesetz, digital-services-act, tkg, e-evidence-regulation, einwilligungsverwaltungsverordnung, data-pipelines]
 relations:

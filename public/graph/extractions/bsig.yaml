@@ -1,5 +1,5 @@
 version: 1
-note_sha256: b8a667e5d10aa4e267f13e80191d85a4b41e0feb1aea879fba8af47c6557c463
+note_sha256: 15ae0e99944dfa94bb0a1072b478109a8ea8f59fb34a00d48c8d6896c7da6c2b
 extracted_by: qwen3:30b-a3b, reviewed by claude
 discusses:
 - nis2-directive

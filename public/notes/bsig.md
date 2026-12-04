@@ -6,7 +6,7 @@ jurisdiction: DE
 instrument: national-law
 status: in-force
 official_reference: BGBl. 2025 I Nr. 301
-consolidated_version: 2026-07-23
+consolidated_version: 2026-12-03
 aliases:
 - BSIG
 - BSI-Gesetz
@@ -14,6 +14,7 @@ aliases:
 sources:
 - https://www.gesetze-im-internet.de/bsig_2025/
 - https://www.recht.bund.de/eli/bund/bgbl-1/2026/355
+- https://www.recht.bund.de/eli/bund/bgbl-1/2026/364
 ---
 
 ## EN
@@ -33,7 +34,7 @@ The BSI Act (BSI-Gesetz, BSIG) is Germany's central cybersecurity law. In the ve
 | Enacted | 2 December 2025, as Article 1 of the Act implementing the NIS2 Directive |
 | Entry into force | 6 December 2025; replaces the BSI Act of 14 August 2009 |
 | Competent authorities | Federal Office for Information Security (BSI) as supervisory authority (§ 59); joint reporting and registration office with the [[bbk\|Federal Office of Civil Protection and Disaster Assistance (BBK)]] (§§ 32, 33); [[federal-ministry-of-the-interior\|Federal Ministry of the Interior]] for prohibiting critical components (§ 41) |
-| Version summarised | consolidated text including the amendments of 11 March, 21 July and 23 July 2026 |
+| Version summarised | consolidated text including the amendments of 11 March, 21 July and 23 July 2026 and the Act to Strengthen Cybersecurity of 30 November 2026; the changes by the act implementing the Cyber Resilience Act of 20 November 2026 are described in the updates only |
 
 ### Scope
 
@@ -90,7 +91,7 @@ Allows the Federal Office to inspect the security of federal communications tech
 
 #### § 8 — Defence against Malware and Threats to Federal Communications Technology
 
-Allows the Federal Office to analyse protocol data and data at the interfaces of federal communications technology automatically to defend against malware, and regulates storage, pseudonymisation and transfers to security authorities.
+Allows the Federal Office to analyse protocol data and data at the interfaces of federal communications technology automatically to defend against malware. Protocol data and internet addresses arising at the interfaces may be stored in pseudonymised form for up to 18 months where they may be needed to defend against malware; data older than three months may only be accessed if there are actual findings that federal systems are affected. The section also governs transfers to law enforcement and police authorities (only with prior court approval), to the domestic intelligence services, the Military Counter-Intelligence Service and the Federal Intelligence Service (on the order of the Federal Ministry of the Interior), and information of the Federal Intelligence Service and the armed forces about attacks.
 
 #### § 9 — Processing of Logging Data of Federal Communications Technology
 
@@ -102,7 +103,7 @@ Allows the Federal Office to order federal administration bodies to take measure
 
 #### § 11 — Restoring the Security or Functioning of IT Systems in Exceptional Cases
 
-Allows the Federal Office, in exceptional cases such as attacks of particular technical quality, to take measures on request to restore IT systems of federal bodies and of particularly important and important entities.
+Allows the Federal Office, in exceptional cases and on request of the entity concerned or a competent authority, to take the measures needed to find and identify impairments of the IT systems of federal administration bodies and of particularly important and important entities and to restore their security or functioning; first measures on site to limit damage and secure emergency operation are free of charge.
 
 #### § 12 — Subscriber Data Requests
 
@@ -118,15 +119,19 @@ Allows the Federal Office to examine IT products and systems on the market and r
 
 #### § 15 — Detection of Attack Methods and Security Risks for Network and IT Security
 
-Allows the Federal Office to scan publicly accessible IT systems for known vulnerabilities and inform those responsible, and to use systems that simulate a successful attack to attackers.
+Allows the Federal Office to scan publicly accessible IT systems for known vulnerabilities and inform those responsible, and to use systems that simulate a successful attack to attackers. It can also require providers of publicly available telecommunications services and of digital services to provide security-relevant technical information on malicious activity, vulnerabilities and current threats, as far as technically possible and economically reasonable; the data must be deleted after 24 months at the latest (§ 15(6)).
 
 #### § 16 — Orders by the Federal Office to Providers of Telecommunications Services
 
-Allows the Federal Office to order providers of publicly available telecommunications services to take measures against significant threats, such as redirecting traffic or distributing clean-up commands against a specific piece of malware to affected systems.
+Allows the Federal Office to order providers of publicly available telecommunications services to take measures against significant threats, such as redirecting traffic or distributing clean-up commands against a specific piece of malware to affected systems; an order may refer to a list of domain names or IP addresses that the Federal Office keeps up to date. The Federal Office collects and publishes information on domain names that pose security risks, with a complaint procedure for the domain holders, and from 3 December 2027 DNS service providers with at least 50 employees or with annual turnover and balance sheet total each above 10 million euros must offer their users DNS-based protection on this basis (§ 16(6), (7)).
+
+#### § 16a — Orders by the Federal Office to Top-Level Domain Name Registries and Domain Name Registration Service Providers
+
+Allows the Federal Office, to avert significant threats, to order top-level domain name registries and domain name registration service providers to change or add name server entries of a domain name it names and to redirect name server queries for subordinate domains to a name server it names; objections and actions have no suspensive effect, and the measures must end once the service no longer poses a threat.
 
 #### § 17 — Orders by the Federal Office to Providers of Digital Services
 
-Allows the Federal Office, in individual cases, to order providers of digital services whose insufficiently secured services significantly threaten the IT systems of many users to take the measures needed to restore a proper state.
+Allows the Federal Office, in individual cases, to order providers of digital services whose insufficiently secured services significantly threaten the IT systems of many users to take the measures needed to restore a proper state (§ 17(1)). To avert significant threats, it can also order certain providers defined in § 2 to redirect or block traffic to a domain name or connection identifier it names (§ 17(2)).
 
 #### § 18 — Orders by the Federal Office to Manufacturers of ICT Products
 
@@ -190,7 +195,7 @@ Requires particularly important and important entities to take effective state-o
 
 #### § 31 — Special Requirements for the Risk Management Measures of Operators of Critical Facilities
 
-Treats stronger protective measures as proportionate for the IT systems of critical facilities and requires their operators to use attack detection systems.
+Treats stronger protective measures as proportionate for the IT systems of critical facilities. Operators must use attack detection systems for the IT systems that are essential for their critical facilities, which continuously and automatically record and analyse parameters from ongoing operation (§ 31(2)). They must also transmit availability indicators and the attack indicators and vulnerability information from these systems to the Federal Office automatically, within twelve months of first being classified as operators but not earlier than twelve months after the Federal Office has published the technical requirements (§ 31(3), (6)); the act also makes it an administrative offence not to use attack detection or not to transmit the data (new nos. 3a and 3b in the provisions on fines, which the act already numbers as § 68).
 
 #### § 32 — Reporting Obligations
 
@@ -270,7 +275,7 @@ Requires top-level domain name registries and domain name registration service p
 
 #### § 50 — Obligation to Grant Access
 
-Requires top-level domain name registries and domain name registration service providers to grant legitimate access seekers access to domain name registration data within 72 hours of a justified request.
+Requires top-level domain name registries and domain name registration service providers to grant legitimate access seekers access to domain name registration data without delay and in any case within 72 hours of a request; if the data are not available, they must say so within 24 hours. The access seeker is responsible for the lawfulness of the request.
 
 #### § 51 — Obligation to Cooperate
 
@@ -302,7 +307,7 @@ Empowers the Federal Ministry of the Interior to issue ordinances, for example o
 
 #### § 57 — Restriction of Fundamental Rights
 
-States that §§ 7, 8, 9, 11, 12, 15 and 16 restrict the secrecy of telecommunications under Article 10 of the Basic Law.
+States that §§ 7, 8, 9, 11, 12, 15, 16, 16a, 17 and 31 restrict the secrecy of telecommunications under Article 10 of the Basic Law.
 
 #### § 58 — Reporting Obligations of the Federal Office
 
@@ -355,8 +360,12 @@ Applies the terms critical facility and critical service and parts of the regist
 | 6 December 2025 | Entry into force; the BSI Act of 2009 is replaced |
 | 6 March 2026 | TLD registries and domain name registration service providers must publish their procedures on registration data (§§ 49, 50) |
 | 11 March 2026 | Amended by the act containing the KRITIS Umbrella Act (BGBl. 2026 I Nr. 66) |
+| 26 November 2026 | First provisions of the act implementing the Cyber Resilience Act apply (see updates) |
+| 3 December 2026 | Act to Strengthen Cybersecurity enters into force (BGBl. 2026 I Nr. 364) |
 | 6 December 2026 | The BSI publishes a description of the procedure of its general reporting point (§ 5(6)) |
 | 17 April 2027 | First report to the European Commission on the number of registered entities, then every two years (§ 58(5)) |
+| 3 December 2027 | Larger DNS service providers must offer DNS-based protection against dangerous domain names (§ 16(7)) |
+| 11 December 2027 | New Part 8 on products with digital elements applies; parts and sections are renumbered (see updates) |
 | 6 December 2028 | Earliest date from which the BSI may require evidence from particularly important entities (§ 61(3)); for hospitals, in principle five years after entry into force |
 
 The KRITIS Umbrella Act's definitions of critical facility and critical service apply only once the ordinance under § 4(3) and § 5(1) of that Act has entered into force; until then, the previous versions continue to apply (§ 66), together with the [[bsi-kritisv|BSI-KritisV]].
@@ -383,7 +392,7 @@ The KRITIS Umbrella Act's definitions of critical facility and critical service 
 - **Research organisations** (Annex 2): organisations whose primary aim is applied research or experimental development for commercial use can be important entities; educational institutions are not research organisations (§ 2 no. 12).
 - **Supply chain and development** (§ 30(2)): risk management measures include supply chain security and security in the acquisition, development and maintenance of IT systems, including vulnerability management; this also covers purchased AI models, libraries and AI services.
 - **Reporting obligations** (§ 32): compromised AI systems, for example through data exfiltration or manipulation, can be significant security incidents that must be reported within 24 hours.
-- **Attack detection** (§ 31(2)): operators of critical facilities must use attack detection systems that continuously and automatically analyse operational data, an area where machine learning is widely used.
+- **Attack detection** (§ 31(2)): operators of critical facilities must use attack detection systems that continuously and automatically analyse operational data, an area where machine learning is widely used; the indicators these systems produce must also be transmitted to the BSI automatically (§ 31(3)).
 - **Examinations and warnings** (§§ 13, 14): the BSI can examine IT products and warn about vulnerabilities naming the manufacturer; this also applies to AI products.
 
 ### Official sources
@@ -395,6 +404,8 @@ The KRITIS Umbrella Act's definitions of critical facility and critical service 
 #### 2026-11-29 — New Part 8 on the Cyber Resilience Act
 The Act implementing the Cyber Resilience Act of 20 November 2026 (BGBl. 2026 I Nr. 355) inserts a new Part 8 "Cybersecurity of products with digital elements": the BSI becomes the market surveillance authority (§ 65) and the notifying authority (§ 66) under the [[cyber-resilience-act|Cyber Resilience Act]] and supports the economic operators concerned (§ 67). The current provisions on fines (§ 65) become § 68 in a new Part 9, supplemented by rules on proceedings and competent authorities for fines under the CRA (§§ 69, 70); the application and transitional provisions (currently § 66) become § 71. The new tasks (§ 3(1), second sentence, nos. 30 and 31, § 5(3), second sentence, no. 6) and the rules on notification apply from 26 November 2026, the other amendments from 11 December 2027; this note still uses the numbering in force until then ([BGBl. 2026 I Nr. 355](https://www.recht.bund.de/eli/bund/bgbl-1/2026/355), Art. 1 and 4; unofficial translation of the German text).
 
+#### 2026-12-04 — Act to Strengthen Cybersecurity
+The Act to Strengthen Cybersecurity of 30 November 2026 ([BGBl. 2026 I Nr. 364](https://www.recht.bund.de/eli/bund/bgbl-1/2026/364), Art. 2) entered into force on 3 December 2026 and extends the BSI's powers. Operators of critical facilities must transmit availability and attack indicators from their attack detection systems to the BSI automatically (§ 31(3)–(6)). The BSI can require security-relevant technical information from telecommunications and digital service providers (§ 15(6)), keep pseudonymised protocol data for up to 18 months (§ 8(2)), order domain registries to change name server entries (new § 16a) and order traffic to dangerous domains to be redirected or blocked (§ 17(2)); from 3 December 2027, larger DNS service providers must offer their users DNS-based protection based on the BSI's information on dangerous domains (§ 16(6), (7)). The act also covers the armed forces' communications technology in some provisions and changes the Federal Police Act, the Federal Criminal Police Office Act, the TDDDG (see [[tdddg|TDDDG]]) and the Energy Industry Act (unofficial translation of the German text).
 ## DE
 
 > **Wichtiger Hinweis:** Diese Seite ist eine LLM-generierte Zusammenfassung. Sie kann unvollständig, veraltet oder falsch sein. Sie ist keine Rechtsberatung und entfaltet keine rechtliche Wirkung; verbindlich ist allein der im Bundesgesetzblatt veröffentlichte Text.
@@ -412,7 +423,7 @@ Das BSI-Gesetz (BSIG) ist das zentrale deutsche Gesetz zur Cybersicherheit. In s
 | Ausgefertigt | 2. Dezember 2025, als Artikel 1 des Gesetzes zur Umsetzung der NIS-2-Richtlinie |
 | Inkrafttreten | 6. Dezember 2025; ersetzt das BSI-Gesetz vom 14. August 2009 |
 | Zuständige Behörden | Bundesamt für Sicherheit in der Informationstechnik (BSI) als Aufsichtsbehörde (§ 59); gemeinsame Melde- und Registrierungsstelle mit dem [[bbk\|Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)]] (§§ 32, 33); [[federal-ministry-of-the-interior\|Bundesministerium des Innern]] für die Untersagung kritischer Komponenten (§ 41) |
-| Zusammengefasste Fassung | konsolidierte Fassung mit den Änderungen vom 11. März, 21. Juli und 23. Juli 2026 |
+| Zusammengefasste Fassung | konsolidierte Fassung mit den Änderungen vom 11. März, 21. Juli und 23. Juli 2026 und durch das Gesetz zur Stärkung der Cybersicherheit vom 30. November 2026; die Änderungen durch das Gesetz zur Durchführung der Cyberresilienz-Verordnung vom 20. November 2026 sind nur in den Aktualisierungen beschrieben |
 
 ### Anwendungsbereich
 
@@ -469,7 +480,7 @@ Erlaubt dem Bundesamt, die Sicherheit der Kommunikationstechnik des Bundes zu ko
 
 #### § 8 – Abwehr von Schadprogrammen und Gefahren für die Kommunikationstechnik des Bundes
 
-Erlaubt dem Bundesamt, Protokolldaten und Daten an den Schnittstellen der Kommunikationstechnik des Bundes automatisiert auszuwerten, um Schadprogramme abzuwehren, und regelt Speicherung, Pseudonymisierung und die Übermittlung an Sicherheitsbehörden.
+Erlaubt dem Bundesamt, Protokolldaten und Daten an den Schnittstellen der Kommunikationstechnik des Bundes automatisiert auszuwerten, um Schadprogramme abzuwehren. Protokolldaten und an den Schnittstellen anfallende Internet-Adressen dürfen pseudonymisiert bis zu 18 Monate gespeichert werden, wenn sie zur Abwehr von Schadprogrammen erforderlich sein können; auf Daten, die länger als drei Monate gespeichert sind, darf nur bei tatsächlichen Erkenntnissen über eine Betroffenheit des Bundes zugegriffen werden. Die Vorschrift regelt außerdem die Übermittlung an Strafverfolgungs- und Polizeibehörden (nur mit vorheriger gerichtlicher Zustimmung), an die Verfassungsschutzbehörden, den Militärischen Abschirmdienst und den Bundesnachrichtendienst (auf Anordnung des Bundesministeriums des Innern) sowie die Unterrichtung von Bundesnachrichtendienst und Bundeswehr über Angriffe.
 
 #### § 9 – Verarbeitung von Protokollierungsdaten der Kommunikationstechnik des Bundes
 
@@ -481,7 +492,7 @@ Regelt die Befugnis des Bundesamts, Maßnahmen zur Abwendung oder Behebung von S
 
 #### § 11 – Wiederherstellung der Sicherheit oder Funktionsfähigkeit informationstechnischer Systeme in herausgehobenen Fällen
 
-Erlaubt dem Bundesamt, in herausgehobenen Fällen, etwa bei Angriffen von besonderer technischer Qualität, auf Ersuchen Maßnahmen zur Wiederherstellung informationstechnischer Systeme von Bundeseinrichtungen sowie besonders wichtigen und wichtigen Einrichtungen zu treffen.
+Erlaubt dem Bundesamt, in herausgehobenen Fällen auf Ersuchen der betroffenen Einrichtung oder einer zuständigen Behörde die Maßnahmen zu treffen, die erforderlich sind, um Beeinträchtigungen der IT-Systeme von Einrichtungen der Bundesverwaltung sowie besonders wichtigen und wichtigen Einrichtungen zu suchen und zu identifizieren und ihre Sicherheit oder Funktionsfähigkeit wiederherzustellen; erste Maßnahmen zur Schadensbegrenzung und zur Sicherstellung des Notbetriebs vor Ort sind gebührenfrei.
 
 #### § 12 – Bestandsdatenauskunft
 
@@ -497,15 +508,19 @@ Erlaubt dem Bundesamt, IT-Produkte und -Systeme auf dem Markt zu untersuchen und
 
 #### § 15 – Detektion von Angriffsmethoden und von Sicherheitsrisiken für die Netz- und IT-Sicherheit
 
-Erlaubt dem Bundesamt, öffentlich erreichbare IT-Systeme auf bekannte Schwachstellen abzufragen und die Verantwortlichen zu informieren, sowie Systeme einzusetzen, die Angreifern einen erfolgreichen Angriff vortäuschen.
+Erlaubt dem Bundesamt, öffentlich erreichbare IT-Systeme auf bekannte Schwachstellen abzufragen und die Verantwortlichen zu informieren, sowie Systeme einzusetzen, die Angreifern einen erfolgreichen Angriff vortäuschen. Außerdem kann es von Anbietern öffentlich zugänglicher Telekommunikationsdienste und geschäftsmäßigen Anbietern digitaler Dienste Auskunft über sicherheitsrelevante technische Informationen zu Schadaktivitäten, Schwachstellen und aktuellen Bedrohungen verlangen, soweit dies technisch möglich und wirtschaftlich zumutbar ist; die Daten sind spätestens nach 24 Monaten zu löschen (§ 15 Abs. 6).
 
 #### § 16 – Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von Telekommunikationsdiensten
 
-Erlaubt dem Bundesamt, Anbietern öffentlich zugänglicher Telekommunikationsdienste zur Abwehr erheblicher Gefahren Maßnahmen anzuordnen, etwa Datenverkehr umzuleiten oder Bereinigungsbefehle gegen ein bestimmtes Schadprogramm an betroffene Systeme zu verteilen.
+Erlaubt dem Bundesamt, Anbietern öffentlich zugänglicher Telekommunikationsdienste zur Abwehr erheblicher Gefahren Maßnahmen anzuordnen, etwa Datenverkehr umzuleiten oder Bereinigungsbefehle gegen ein bestimmtes Schadprogramm an betroffene Systeme zu verteilen; eine Anordnung kann auf eine Liste von Domain-Namen oder IP-Adressen verweisen, die das Bundesamt fortschreibt. Das Bundesamt sammelt und veröffentlicht Informationen zu Domain-Namen, von denen Sicherheitsrisiken ausgehen, mit einer Beschwerdemöglichkeit für die Berechtigten, und DNS-Diensteanbieter mit mindestens 50 Mitarbeitern oder mit Jahresumsatz und Jahresbilanzsumme von jeweils über 10 Millionen Euro müssen ihren Nutzern ab dem 3. Dezember 2027 auf dieser Grundlage einen DNS-basierten Schutz anbieten (§ 16 Abs. 6, 7).
+
+#### § 16a – Anordnungen des Bundesamtes gegenüber Top Level Domain Name Registries und Domain-Name-Registry-Dienstleistern
+
+Erlaubt dem Bundesamt, zur Abwehr erheblicher Gefahren Top Level Domain Name Registries und Domain-Name-Registry-Dienstleistern anzuordnen, die Nameserver-Einträge eines benannten Domain-Namens zu ändern oder zu ergänzen und Nameserveranfragen an untergeordnete Domains auf einen vom Bundesamt benannten Nameserver umzuleiten; Widerspruch und Anfechtungsklage haben keine aufschiebende Wirkung, und die Maßnahmen sind zu beenden, sobald von dem Dienst keine Gefahr mehr ausgeht.
 
 #### § 17 – Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von digitalen Diensten
 
-Erlaubt dem Bundesamt, Anbietern digitaler Dienste, deren unzureichend gesicherte Dienste die IT-Systeme vieler Nutzer erheblich gefährden, im Einzelfall die zur Herstellung des ordnungsgemäßen Zustands nötigen Maßnahmen anzuordnen.
+Erlaubt dem Bundesamt, Anbietern digitaler Dienste, deren unzureichend gesicherte Dienste die IT-Systeme vieler Nutzer erheblich gefährden, im Einzelfall die zur Herstellung des ordnungsgemäßen Zustands nötigen Maßnahmen anzuordnen (§ 17 Abs. 1). Zur Abwehr erheblicher Gefahren kann es außerdem bestimmten in § 2 bezeichneten Anbietern anordnen, den Datenverkehr an einen benannten Domain-Namen oder eine benannte Anschlusskennung umzuleiten oder zu unterbinden (§ 17 Abs. 2).
 
 #### § 18 – Anordnungen von Maßnahmen des Bundesamtes gegenüber Herstellern von IKT-Produkten
 
@@ -569,7 +584,7 @@ Verpflichtet besonders wichtige und wichtige Einrichtungen zu wirksamen Risikoma
 
 #### § 31 – Besondere Anforderungen an die Risikomanagementmaßnahmen von Betreibern kritischer Anlagen
 
-Lässt für die IT-Systeme kritischer Anlagen auch weitergehende Schutzmaßnahmen als verhältnismäßig gelten und verpflichtet deren Betreiber, Systeme zur Angriffserkennung einzusetzen.
+Lässt für die IT-Systeme kritischer Anlagen auch weitergehende Schutzmaßnahmen als verhältnismäßig gelten. Betreiber müssen für die IT-Systeme, die für ihre kritischen Anlagen maßgeblich sind, Systeme zur Angriffserkennung einsetzen, die Parameter aus dem laufenden Betrieb kontinuierlich und automatisch erfassen und auswerten (§ 31 Abs. 2). Außerdem müssen sie Verfügbarkeitsindikatoren sowie Angriffsindikatoren und Schwachstelleninformationen aus diesen Systemen automatisiert an das Bundesamt übermitteln, innerhalb von zwölf Monaten, nachdem sie als Betreiber gelten, jedoch nicht früher als zwölf Monate nach der Veröffentlichung der Anforderungen durch das Bundesamt (§ 31 Abs. 3, 6); das Gesetz macht es außerdem zur Ordnungswidrigkeit, keine Angriffserkennung einzusetzen oder die Daten nicht zu übermitteln (neue Nummern 3a und 3b in den Bußgeldvorschriften, die das Gesetz bereits als § 68 bezeichnet).
 
 #### § 32 – Meldepflichten
 
@@ -649,7 +664,7 @@ Verpflichtet Top Level Domain Name Registries und Domain-Name-Registry-Dienstlei
 
 #### § 50 – Verpflichtung zur Zugangsgewährung
 
-Verpflichtet Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister, berechtigten Zugangsnachfragern auf begründeten Antrag innerhalb von 72 Stunden Zugang zu Domain-Namen-Registrierungsdaten zu gewähren.
+Verpflichtet Top Level Domain Name Registries und Domain-Name-Registry-Dienstleister, berechtigten Zugangsnachfragern auf Antrag unverzüglich und in jedem Fall innerhalb von 72 Stunden Zugang zu Domain-Namen-Registrierungsdaten zu gewähren; liegen die Daten nicht vor, ist dies innerhalb von 24 Stunden mitzuteilen. Die Verantwortung für die Zulässigkeit des Antrags trägt der Zugangsnachfrager.
 
 #### § 51 – Kooperationspflicht
 
@@ -681,7 +696,7 @@ Ermächtigt das Bundesministerium des Innern zu Rechtsverordnungen, etwa über Z
 
 #### § 57 – Einschränkung von Grundrechten
 
-Stellt fest, dass die §§ 7, 8, 9, 11, 12, 15 und 16 das Fernmeldegeheimnis nach Artikel 10 des Grundgesetzes einschränken.
+Stellt fest, dass die §§ 7, 8, 9, 11, 12, 15, 16, 16a, 17 und 31 das Fernmeldegeheimnis nach Artikel 10 des Grundgesetzes einschränken.
 
 #### § 58 – Berichtspflichten des Bundesamtes
 
@@ -734,8 +749,12 @@ Lässt die Begriffe kritische Anlage und kritische Dienstleistung sowie Teile de
 | 6. Dezember 2025 | Inkrafttreten; das BSI-Gesetz von 2009 wird abgelöst |
 | 6. März 2026 | TLD-Registries und Domain-Name-Registry-Dienstleister müssen ihre Verfahren zu Registrierungsdaten veröffentlichen (§§ 49, 50) |
 | 11. März 2026 | Änderung durch das Gesetz mit dem KRITIS-Dachgesetz (BGBl. 2026 I Nr. 66) |
+| 26. November 2026 | Erste Vorschriften des Gesetzes zur Durchführung der Cyberresilienz-Verordnung gelten (siehe Aktualisierungen) |
+| 3. Dezember 2026 | Inkrafttreten des Gesetzes zur Stärkung der Cybersicherheit (BGBl. 2026 I Nr. 364) |
 | 6. Dezember 2026 | Das BSI veröffentlicht eine Verfahrensbeschreibung für seine allgemeine Meldestelle (§ 5 Abs. 6) |
 | 17. April 2027 | Erster Bericht an die Europäische Kommission über die Zahl registrierter Einrichtungen, danach alle zwei Jahre (§ 58 Abs. 5) |
+| 3. Dezember 2027 | Größere DNS-Diensteanbieter müssen einen DNS-basierten Schutz vor gefährlichen Domain-Namen anbieten (§ 16 Abs. 7) |
+| 11. Dezember 2027 | Neuer Teil 8 zu Produkten mit digitalen Elementen gilt; Teile und Paragrafen werden neu nummeriert (siehe Aktualisierungen) |
 | 6. Dezember 2028 | Frühester Zeitpunkt, ab dem das BSI von besonders wichtigen Einrichtungen Nachweise anfordern kann (§ 61 Abs. 3); für Krankenhäuser grundsätzlich fünf Jahre nach Inkrafttreten |
 
 Die Begriffe kritische Anlage und kritische Dienstleistung des KRITIS-Dachgesetzes gelten erst, wenn die Rechtsverordnung nach § 4 Abs. 3 und § 5 Abs. 1 des KRITIS-Dachgesetzes in Kraft ist; bis dahin gelten die bisherigen Fassungen weiter (§ 66), zusammen mit der [[bsi-kritisv|BSI-KritisV]].
@@ -762,7 +781,7 @@ Die Begriffe kritische Anlage und kritische Dienstleistung des KRITIS-Dachgesetz
 - **Forschungseinrichtungen** (Anlage 2): Einrichtungen, deren Hauptziel angewandte Forschung oder experimentelle Entwicklung zur kommerziellen Nutzung ist, können wichtige Einrichtungen sein; Bildungseinrichtungen gelten nicht als Forschungseinrichtungen (§ 2 Nr. 12).
 - **Lieferkette und Entwicklung** (§ 30 Abs. 2): Die Risikomanagementmaßnahmen umfassen die Sicherheit der Lieferkette sowie Sicherheit bei Erwerb, Entwicklung und Wartung von IT-Systemen einschließlich Schwachstellenmanagement; das betrifft auch zugekaufte KI-Modelle, Bibliotheken und KI-Dienste.
 - **Meldepflichten** (§ 32): Kompromittierte KI-Systeme, etwa durch Datenabfluss oder Manipulation, können erhebliche Sicherheitsvorfälle sein, die innerhalb von 24 Stunden gemeldet werden müssen.
-- **Angriffserkennung** (§ 31 Abs. 2): Betreiber kritischer Anlagen müssen Systeme zur Angriffserkennung einsetzen, die Betriebsdaten kontinuierlich und automatisch auswerten; hier kommen häufig maschinelle Lernverfahren zum Einsatz.
+- **Angriffserkennung** (§ 31 Abs. 2): Betreiber kritischer Anlagen müssen Systeme zur Angriffserkennung einsetzen, die Betriebsdaten kontinuierlich und automatisch auswerten; hier kommen häufig maschinelle Lernverfahren zum Einsatz; die dabei anfallenden Indikatoren sind außerdem automatisiert an das BSI zu übermitteln (§ 31 Abs. 3).
 - **Prüfungen und Warnungen** (§§ 13, 14): Das BSI kann IT-Produkte untersuchen und unter Nennung des Herstellers vor Schwachstellen warnen; das gilt auch für KI-Produkte.
 
 ### Amtliche Quellen
@@ -773,3 +792,6 @@ Die Begriffe kritische Anlage und kritische Dienstleistung des KRITIS-Dachgesetz
 
 #### 2026-11-29 — Neuer Teil 8 zur Cyberresilienz-Verordnung
 Das Gesetz zur Durchführung der Cyberresilienz-Verordnung vom 20. November 2026 (BGBl. 2026 I Nr. 355) fügt einen neuen Teil 8 „Cybersicherheit von Produkten mit digitalen Elementen“ ein: Das BSI wird Marktüberwachungsbehörde (§ 65) und notifizierende Behörde (§ 66) nach der [[cyber-resilience-act|Cyberresilienz-Verordnung]] und unterstützt die betroffenen Wirtschaftsakteure (§ 67). Die bisherigen Bußgeldvorschriften (§ 65) werden zu § 68 in einem neuen Teil 9, ergänzt um Regeln zum Verfahren und zu den zuständigen Behörden für Geldbußen nach der CRA (§§ 69, 70); die Anwendungsbestimmungen und Übergangsregelungen (bisher § 66) werden zu § 71. Die neuen Aufgaben (§ 3 Abs. 1 Satz 2 Nr. 30 und 31, § 5 Abs. 3 Satz 2 Nr. 6) und die Regeln zur Notifizierung gelten seit dem 26. November 2026, die übrigen Änderungen ab dem 11. Dezember 2027; diese Notiz verwendet noch die bis dahin geltende Nummerierung ([BGBl. 2026 I Nr. 355](https://www.recht.bund.de/eli/bund/bgbl-1/2026/355), Art. 1 und 4).
+
+#### 2026-12-04 — Gesetz zur Stärkung der Cybersicherheit
+Das Gesetz zur Stärkung der Cybersicherheit vom 30. November 2026 ([BGBl. 2026 I Nr. 364](https://www.recht.bund.de/eli/bund/bgbl-1/2026/364), Art. 2) ist am 3. Dezember 2026 in Kraft getreten und erweitert die Befugnisse des BSI. Betreiber kritischer Anlagen müssen Verfügbarkeits- und Angriffsindikatoren aus ihren Systemen zur Angriffserkennung automatisiert an das BSI übermitteln (§ 31 Abs. 3 bis 6). Das BSI kann von Telekommunikations- und Digitaldiensteanbietern sicherheitsrelevante technische Informationen verlangen (§ 15 Abs. 6), pseudonymisierte Protokolldaten bis zu 18 Monate speichern (§ 8 Abs. 2), Domain-Registries zur Änderung von Nameserver-Einträgen verpflichten (neuer § 16a) und anordnen, Datenverkehr zu gefährlichen Domains umzuleiten oder zu unterbinden (§ 17 Abs. 2); größere DNS-Diensteanbieter müssen ihren Nutzern ab dem 3. Dezember 2027 einen DNS-basierten Schutz auf Grundlage der BSI-Informationen zu gefährlichen Domains anbieten (§ 16 Abs. 6, 7). Einzelne Vorschriften erfassen zudem die Kommunikationstechnik der Bundeswehr; geändert werden außerdem das Bundespolizeigesetz, das BKA-Gesetz, das TDDDG (siehe [[tdddg|TDDDG]]) und das Energiewirtschaftsgesetz.
