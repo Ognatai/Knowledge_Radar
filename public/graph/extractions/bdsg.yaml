@@ -1,5 +1,5 @@
 version: 1
-note_sha256: 420c2a05cfc60ae3726a560b28efeb030f2bd1b7126a3da476d3b91bec107b5a
+note_sha256: 74deb0840e457bf7e36ff40a890860405f510bb6bbb8dcc87f53c0bfcf6b34db
 extracted_by: qwen3:30b-a3b, reviewed by claude
 discusses:
 - gdpr
@@ -35,7 +35,7 @@ relations:
 - from: bdsg
   type: REGULATES
   to: credit-scoring
-  evidence: § 31 sets out when probability values about a person's future behaviour (scoring) may be used for contract decisions
+  evidence: It permits decisions based solely on a probability value (score) as an exception to the prohibition in Art. 22(1) GDPR
 - from: bdsg
   type: REGULATES
   to: video-surveillance

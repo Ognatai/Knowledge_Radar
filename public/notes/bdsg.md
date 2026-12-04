@@ -6,13 +6,18 @@ jurisdiction: DE
 instrument: national-law
 status: in-force
 official_reference: BGBl. I 2017, 2097
-consolidated_version: 2026-05-12
+consolidated_version: 2026-11-20
 aliases:
 - BDSG
 - Bundesdatenschutzgesetz
 - Federal Data Protection Act
 sources:
 - https://www.gesetze-im-internet.de/bdsg_2018/
+- https://www.gesetze-im-internet.de/bdsg_2018/__37a.html
+- https://dserver.bundestag.de/btd/21/053/2105381.pdf
+- https://www.gesetze-im-internet.de/uklag/__2.html
+- https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf
+- https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf
 ---
 
 ## EN
@@ -32,7 +37,7 @@ The Federal Data Protection Act (Bundesdatenschutzgesetz, BDSG) is Germany's gen
 | Enacted | 30 June 2017, as Article 1 of the Data Protection Adaptation and Implementation Act EU (DSAnpUG-EU) |
 | Entry into force | 25 May 2018, together with the application of the GDPR; replaced the previous BDSG |
 | Competent authorities | Federal Commissioner for Data Protection and Freedom of Information (BfDI) for federal public bodies; state data protection authorities for private bodies (§ 40) |
-| Version summarised | consolidated text, last amended by Article 3 of the Act of 12 May 2026 |
+| Version summarised | consolidated text as of 20 November 2026, when § 31 was replaced by § 37a |
 
 ### Scope
 
@@ -227,49 +232,9 @@ Restricts information obligations and the right of access under the GDPR, and th
 
 Requires credit agencies to treat information requests from lenders in other EU Member States like domestic ones, and requires consumers to be informed if a credit application is refused because of such information.
 
-#### § 31 — Protection of Commercial Transactions in Scoring and Creditworthiness Reports
+#### § 31 — (repealed)
 
-##### What is it about?
-
-§ 31 sets out when probability values about a person's future behaviour (scoring) may be used for contract decisions, and which claims may be included in credit scores of credit agencies. On the relationship with Art. 22 GDPR, see the CJEU judgment C-634/21 (SCHUFA) in the timeline.
-
-##### What does the section require?
-
-- **Paragraph 1** – A probability value about a specific future behaviour of a natural person may be used to decide on establishing, carrying out or terminating a contract with that person only if
-  1. data protection law has been complied with,
-  2. the data used are demonstrably relevant for the calculation on the basis of a scientifically recognised mathematical-statistical method,
-  3. address data were not the only data used, and
-  4. where address data are used, the data subject was informed beforehand; this must be documented.
-- **Paragraph 2** – A value on a person's ability and willingness to pay determined by a credit agency may include information about claims only if paragraph 1 is met and the claims are due and unpaid and
-  1. established by a final or provisionally enforceable judgment, or covered by an enforceable title under § 794 of the Code of Civil Procedure,
-  2. established under § 178 of the Insolvency Code and not disputed by the debtor at the verification meeting,
-  3. expressly acknowledged by the debtor,
-  4. undisputed after at least **two** written reminders, the first at least **four weeks** earlier, with prior notice that a credit agency may take the claim into account, or
-  5. arising from a contract that can be terminated without notice because of payment arrears, where the debtor was informed beforehand that a credit agency may take the claim into account.
-
-  The processing of other creditworthiness data under general data protection law remains unaffected.
-
-##### Who is affected?
-
-Companies using scores for contract decisions, such as banks, mail-order retailers, landlords or insurers, and credit agencies that calculate credit scores. The scored natural persons are the protected persons.
-
-##### What is not specified?
-
-- Which methods count as "scientifically recognised" and how the relevance of the data is to be demonstrated.
-- How scoring by the credit agency and the use of the score by the company relate to each other; the CJEU's SCHUFA judgment (C-634/21) is decisive here.
-
-##### What could this mean in practice?
-
-**Possible implementation – not a legally prescribed checklist:**
-
-- For Machine Learning models used in scoring, document that every feature is demonstrably relevant for the prediction, for example by validation on test data.
-- Design models so that they do not rely on address data alone, and inform data subjects before address data are used.
-- Before claims data are used in a model, check that one of the five cases of paragraph 2 applies.
-- Check whether the decision draws strongly on the score within the meaning of Art. 22 GDPR and, if so, provide the safeguards required there.
-
-##### When does it apply?
-
-Applies since the Act entered into force on **25 May 2018**.
+Until 19 November 2026, § 31 governed the protection of commercial transactions in scoring and creditworthiness reports. It was repealed with effect from 20 November 2026; its rules continue, extended, in § 37a.
 
 **Chapter 2 — Rights of the Data Subject**
 
@@ -296,6 +261,53 @@ Excludes the right to object under Article 21(1) GDPR against public bodies wher
 #### § 37 — Automated Individual Decisions Including Profiling
 
 Adds an exception to the right under Article 22 GDPR not to be subject to solely automated decisions, for decisions under insurance contracts.
+
+#### § 37a — Scoring
+
+##### What is it about?
+
+Since 20 November 2026, § 37a has replaced the former § 31. It permits decisions based solely on a probability value (score) as an exception to the prohibition in Art. 22(1) GDPR, relying on the opening clause in Art. 22(2)(b) GDPR, and ties them to safeguards for the data subject. According to the explanatory memorandum, it turns § 31 into such an exception and implements the case law of the CJEU (C-634/21, SCHUFA) ([BT-Drs. 21/5381](https://dserver.bundestag.de/btd/21/053/2105381.pdf)).
+
+##### What does the section require?
+
+- **Paragraph 1** – Beyond the exceptions in Art. 22(2)(a) (contract) and (c) (consent) GDPR, the right not to be subject to a solely automated decision does not apply where probability values about a natural person are created or used on
+  1. a specific future behaviour of the person, to decide on establishing, carrying out or terminating a contract with them, or
+  2. their ability and willingness to pay, by credit agencies and including information about claims.
+- **Paragraph 2** – Such probability values may only be created or used if
+  1. their calculation does **not** use special categories of personal data (Art. 9(1) GDPR), the person's age, sex or name, data from the use of social networks, information about incoming and outgoing payments on bank accounts, or address data,
+  2. they do not concern a minor, and
+  3. the data used are demonstrably relevant for the calculation on the basis of a scientifically recognised mathematical-statistical method and the values are not processed for any other purpose.
+- **Paragraph 3** – Values of credit agencies (paragraph 1 no. 2) may include only claims that are due and unpaid and that are
+  1. established by a final or provisionally enforceable judgment, or covered by an enforceable title under § 794 of the Code of Civil Procedure,
+  2. established under § 178 of the Insolvency Code and not disputed by the debtor at the verification meeting,
+  3. expressly acknowledged by the debtor,
+  4. undisputed after at least **two** written reminders, the first at least **four weeks** earlier, with prior notice that a credit agency may take the claim into account, or
+  5. arising from a contract that can be terminated without notice because of payment arrears, where the debtor was informed beforehand that a credit agency may take the claim into account.
+- **Paragraph 4** – Whoever creates probability values must, on request and within the time limit of Art. 12(3) GDPR, tell the data subject in clear and plain language: the data and criteria used, the weighting of the criteria and categories of criteria that influence the value most, the meaning of the specific value, and the values created and their recipients. The information needed for this must be stored for one year.
+- **Paragraph 5** – Towards the controller, the data subject has the right to contest a decision based on such values, to express their point of view and to obtain a decision by a natural person.
+
+##### Who is affected?
+
+Companies that create or use scores for contract decisions, such as banks, mail-order retailers, landlords or insurers, and credit agencies. The scored natural persons are the protected persons; consumer associations can bring injunction proceedings for breaches of § 37a ([§ 2(2) no. 14 UKlaG](https://www.gesetze-im-internet.de/uklag/__2.html)).
+
+##### What is not specified?
+
+- Which methods count as "scientifically recognised" and how the relevance of the data is to be demonstrated.
+- How to treat features that are not excluded themselves but correlate strongly with excluded data such as age or sex (proxy features); see [[fairness-metrics|fairness metrics]].
+- What applies to scoring outside Art. 22 GDPR. § 37a is not a legal basis for processing; according to the German data protection authorities, however, the lists in paragraphs 2 and 3 have to be taken into account in the balancing of interests under Art. 6(1)(f) GDPR and in the necessity test under Art. 6(1)(b) or (c) GDPR ([DSK resolution of 26 November 2026](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf)).
+
+##### What could this mean in practice?
+
+**Possible implementation – not a legally prescribed checklist:**
+
+- Check the features of scoring models against the exclusions of paragraph 2, including derived features such as first names, year of birth or postcode.
+- For Machine Learning models, document that every feature is demonstrably relevant for the prediction, for example by validation on test data.
+- Prepare for requests under paragraph 4: be able to output the most influential criteria and their weighting for an individual score, for example with [[explainable-ai|explainable AI]] methods, and keep the information for one year.
+- Set up a procedure for contesting decisions and for a human decision under paragraph 5, and exclude minors before calculating a score.
+
+##### When does it apply?
+
+Applies since **20 November 2026**; inserted by the Act implementing Directive (EU) 2023/2225 on credit agreements for consumers and regulating the promotion of climate-neutral mobility ([§ 37a BDSG](https://www.gesetze-im-internet.de/bdsg_2018/__37a.html)).
 
 **Chapter 3 — Obligations of Controllers and Processors**
 
@@ -529,6 +541,8 @@ Allows public and non-public bodies to process personal data for state awards an
 | 2019 | Second Data Protection Adaptation and Implementation Act EU; among other things, it raises the threshold for appointing a data protection officer in private bodies to 20 persons (§ 38) |
 | 30 March 2023 | CJEU judgment C-34/21 on a Hessian provision worded like § 26(1) BDSG: such national rules on employee data must meet the requirements of Art. 88(2) GDPR |
 | 7 December 2023 | CJEU judgment C-634/21 (SCHUFA): calculating a credit score can itself be an automated decision under Art. 22 GDPR, which raises questions about § 31 BDSG |
+| 20 November 2026 | § 31 is repealed and replaced by § 37a (scoring): an exception to Art. 22(1) GDPR with a list of excluded data and rights to information and to contest decisions |
+| 26 November 2026 | Resolutions of the German data protection authorities (DSK) on the scope of § 37a and against credit checks before the choice of payment method |
 
 ### Enforcement and penalties
 
@@ -536,6 +550,7 @@ Allows public and non-public bodies to process personal data for state awards an
 - **GDPR fines**: fines under Art. 83 GDPR are imposed under the German Act on Regulatory Offences (OWiG), with modifications (§ 41). No fines are imposed on federal public bodies (§ 43(3)).
 - **Own fines** (§ 43): up to **EUR 50,000** for infringements of the consumer credit rules of § 30.
 - **Criminal offences** (§ 42): up to **3 years** imprisonment for knowingly and commercially passing on or disclosing non-public personal data of a large number of persons without authorisation; up to **2 years** for unauthorised processing or obtaining data by deception for payment or with intent to enrich or harm. Prosecution only on application (§ 42(3)).
+- **Injunctions**: consumer associations can bring injunction proceedings for breaches of §§ 30 and 37a (§ 2(2) no. 14 UKlaG).
 - **Court actions** (§ 44): data subjects can sue controllers and processors at the court of an establishment or at their own habitual residence.
 
 ### Relationship to other acts
@@ -549,7 +564,7 @@ Allows public and non-public bodies to process personal data for state awards an
 ### Relevance for AI development
 
 - **Employee data** (§ 26): AI tools in recruiting, performance analysis or workforce monitoring process employee data; § 26 and works agreements govern this, but after C-34/21 the GDPR's general legal bases have to be checked as well.
-- **Scoring** (§ 31): models predicting a person's future behaviour for contract decisions, e.g. credit scoring, must rely on a scientifically recognised mathematical-statistical method and may not use address data only.
+- **Scoring** (§ 37a): models predicting a person's future behaviour for contract decisions, e.g. credit scoring, may not use special categories of data, age, sex, name, social network data, bank account transactions or address data, must rely on a scientifically recognised mathematical-statistical method, and must be explainable on request: data subjects can ask for the most influential criteria and their weighting and demand a human decision.
 - **Automated decisions** (§ 37): an additional exception to Art. 22 GDPR, limited to decisions under insurance contracts.
 - **Special categories and research** (§§ 22, 27): health or biometric data may be processed for research and statistics without consent if the controller's interests significantly outweigh those of the data subject, with appropriate safeguards; this is relevant for training models on such data, also for [[bias-in-nlp|bias analysis]] and [[fairness-metrics|fairness testing]].
 - **Video surveillance** (§ 4): [[computer-vision|computer vision]] on cameras in publicly accessible spaces is only permitted for the purposes listed and has to be made recognisable.
@@ -558,6 +573,13 @@ Allows public and non-public bodies to process personal data for state awards an
 ### Official sources
 
 - [Bundesdatenschutzgesetz on gesetze-im-internet.de (German)](https://www.gesetze-im-internet.de/bdsg_2018/)
+- Recommendation and report of the Bundestag committee on the Act implementing Directive (EU) 2023/2225, with § 37a and its explanatory memorandum: [BT-Drs. 21/5381 (German)](https://dserver.bundestag.de/btd/21/053/2105381.pdf)
+- DSK resolutions of 26 November 2026: [scope of § 37a](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf) and [no credit check before the choice of payment method](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf) (German)
+
+### Updates
+
+#### 2026-11-29 — DSK on § 37a and on credit checks before the choice of payment method
+The German data protection authorities (DSK) adopted two resolutions on 26 November 2026. On § 37a: the provision is an exception to the prohibition in Art. 22(1) GDPR but not a legal basis; scoring outside Art. 22 GDPR also needs a legal basis under Art. 6(1) GDPR, and the lists in paragraphs 2 and 3 have to be taken into account in the balancing of interests or necessity test, whether or not the score serves an automated decision. On so-called anticipatory payment steering: a credit check carried out first in order to decide, based on creditworthiness, which payment methods to offer is in principle unlawful, in shops and online. It can only be lawful once the person has chosen a payment method that carries a default risk, such as purchase on invoice, direct debit or instalments, and this has to be made transparent when the choice is made; consent obtained through general terms and conditions is usually not sufficient. Credit agencies must design their request options so that such advance checks are ruled out as far as possible, for example with specific purposes such as "purchase on invoice" instead of a general "credit check" ([resolution on § 37a](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf); [resolution on payment steering](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf); unofficial translation of the German texts).
 
 ## DE
 
@@ -576,7 +598,7 @@ Das Bundesdatenschutzgesetz (BDSG) ist neben der [[gdpr|DSGVO]] das allgemeine D
 | Ausgefertigt | 30. Juni 2017, als Artikel 1 des Datenschutz-Anpassungs- und -Umsetzungsgesetzes EU (DSAnpUG-EU) |
 | Inkrafttreten | 25. Mai 2018, zusammen mit dem Geltungsbeginn der DSGVO; löste das bisherige BDSG ab |
 | Zuständige Behörden | die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI) für öffentliche Stellen des Bundes; die Landesdatenschutzbehörden für nichtöffentliche Stellen (§ 40) |
-| Zusammengefasste Fassung | konsolidierte Fassung, zuletzt geändert durch Artikel 3 des Gesetzes vom 12. Mai 2026 |
+| Zusammengefasste Fassung | konsolidierte Fassung mit Stand 20. November 2026, als § 31 durch § 37a ersetzt wurde |
 
 ### Anwendungsbereich
 
@@ -771,49 +793,9 @@ Beschränkt Informationspflichten und Auskunftsrecht nach der DSGVO sowie die Be
 
 Verpflichtet Auskunfteien, Auskunftsverlangen von Darlehensgebern aus anderen EU-Mitgliedstaaten wie inländische zu behandeln, und verlangt die Unterrichtung von Verbrauchern, deren Kreditantrag aufgrund einer Auskunft abgelehnt wird.
 
-#### § 31 – Schutz des Wirtschaftsverkehrs bei Scoring und Bonitätsauskünften
+#### § 31 – (weggefallen)
 
-##### Worum geht es?
-
-§ 31 regelt, unter welchen Voraussetzungen Wahrscheinlichkeitswerte über das künftige Verhalten einer Person (Scoring) für Entscheidungen über Verträge verwendet werden dürfen, und welche Forderungen in Bonitätsscores von Auskunfteien einfließen dürfen. Zum Verhältnis zu Art. 22 DSGVO siehe das EuGH-Urteil C-634/21 (SCHUFA) im Zeitplan.
-
-##### Was verlangt die Vorschrift?
-
-- **Absatz 1** – Ein Wahrscheinlichkeitswert über ein bestimmtes künftiges Verhalten einer natürlichen Person darf zur Entscheidung über Begründung, Durchführung oder Beendigung eines Vertrags mit ihr nur verwendet werden, wenn
-  1. die Vorschriften des Datenschutzrechts eingehalten wurden,
-  2. die genutzten Daten nach einem wissenschaftlich anerkannten mathematisch-statistischen Verfahren nachweisbar für die Berechnung erheblich sind,
-  3. nicht ausschließlich Anschriftendaten genutzt wurden und
-  4. die betroffene Person bei Nutzung von Anschriftendaten vorher unterrichtet wurde; die Unterrichtung ist zu dokumentieren.
-- **Absatz 2** – Ein von einer Auskunftei ermittelter Wert zur Zahlungsfähigkeit und Zahlungswilligkeit darf Informationen über Forderungen nur einbeziehen, wenn die Voraussetzungen des Absatzes 1 vorliegen und es sich um fällige, nicht erbrachte Forderungen handelt, die
-  1. durch ein rechtskräftiges oder vorläufig vollstreckbares Urteil festgestellt sind oder für die ein Schuldtitel nach § 794 ZPO vorliegt,
-  2. nach § 178 InsO festgestellt und im Prüfungstermin nicht bestritten wurden,
-  3. ausdrücklich anerkannt wurden,
-  4. nach mindestens **zwei** schriftlichen Mahnungen, deren erste mindestens **vier Wochen** zurückliegt, und vorheriger Unterrichtung über eine mögliche Berücksichtigung durch eine Auskunftei unbestritten geblieben sind, oder
-  5. aus einem Vertrag stammen, der wegen Zahlungsrückständen fristlos gekündigt werden kann, wenn der Schuldner vorher über eine mögliche Berücksichtigung unterrichtet wurde.
-
-  Die Verarbeitung anderer bonitätsrelevanter Daten nach allgemeinem Datenschutzrecht bleibt unberührt.
-
-##### Wer ist betroffen?
-
-Unternehmen, die Scores für Vertragsentscheidungen verwenden, etwa Banken, Versandhändler, Vermieter oder Versicherungen, sowie Auskunfteien, die Bonitätsscores ermitteln. Geschützt sind die bewerteten natürlichen Personen.
-
-##### Was ist nicht ausdrücklich geregelt?
-
-- Welche Verfahren als „wissenschaftlich anerkannt“ gelten und wie die Erheblichkeit der Daten nachzuweisen ist.
-- Wie Scoring durch die Auskunftei selbst und die Verwendung des Scores durch das Unternehmen voneinander abzugrenzen sind; dazu ist das SCHUFA-Urteil des EuGH (C-634/21) maßgeblich.
-
-##### Was könnte das in der Praxis bedeuten?
-
-**Mögliche Umsetzung – keine gesetzlich vorgeschriebene Checkliste:**
-
-- Für Machine-Learning-Modelle im Scoring dokumentieren, dass jedes verwendete Merkmal nachweisbar für die Vorhersage erheblich ist, etwa durch Validierung auf Testdaten.
-- Modelle so gestalten, dass sie nicht allein auf Anschriftendaten beruhen, und Betroffene vor der Nutzung von Anschriftendaten unterrichten.
-- Bei Forderungsdaten prüfen, ob eine der fünf Fallgruppen des Absatzes 2 erfüllt ist, bevor sie in ein Modell einfließen.
-- Prüfen, ob die Entscheidung im Sinne von Art. 22 DSGVO maßgeblich auf dem Score beruht, und dann die dortigen Schutzmaßnahmen vorsehen.
-
-##### Ab wann gilt die Vorschrift?
-
-Gilt seit dem Inkrafttreten des Gesetzes am **25. Mai 2018**.
+Bis zum 19. November 2026 regelte § 31 den Schutz des Wirtschaftsverkehrs bei Scoring und Bonitätsauskünften. Seit dem 20. November 2026 ist er aufgehoben; seine Regeln stehen, erweitert, in § 37a.
 
 **Kapitel 2 – Rechte der betroffenen Person**
 
@@ -840,6 +822,53 @@ Schließt das Widerspruchsrecht nach Artikel 21 Absatz 1 DSGVO gegenüber öffen
 #### § 37 – Automatisierte Entscheidungen im Einzelfall einschließlich Profiling
 
 Regelt das Recht der betroffenen Person, keiner ausschließlich automatisierten Entscheidung unterworfen zu werden, mit Ausnahmen bei Entscheidungen im Rahmen der Leistungserbringung nach einem Versicherungsvertrag.
+
+#### § 37a – Scoring
+
+##### Worum geht es?
+
+§ 37a ersetzt seit dem 20. November 2026 den bisherigen § 31. Die Vorschrift lässt Entscheidungen, die ausschließlich auf einem Wahrscheinlichkeitswert (Score) beruhen, als Ausnahme vom Verbot des Art. 22 Abs. 1 DSGVO zu, gestützt auf die Öffnungsklausel des Art. 22 Abs. 2 Buchst. b DSGVO, und verbindet sie mit Schutzmaßnahmen für die betroffene Person. Nach der Gesetzesbegründung überführt sie § 31 in eine solche Ausnahmevorschrift und setzt die Rechtsprechung des EuGH (C-634/21, SCHUFA) um ([BT-Drs. 21/5381](https://dserver.bundestag.de/btd/21/053/2105381.pdf)).
+
+##### Was verlangt die Vorschrift?
+
+- **Absatz 1** – Über die Ausnahmen des Art. 22 Abs. 2 Buchst. a (Vertrag) und c (Einwilligung) DSGVO hinaus besteht das Recht, keiner ausschließlich automatisierten Entscheidung unterworfen zu werden, nicht, wenn zu einer natürlichen Person Wahrscheinlichkeitswerte erstellt oder verwendet werden über
+  1. ein bestimmtes künftiges Verhalten der Person zur Entscheidung über Begründung, Durchführung oder Beendigung eines Vertragsverhältnisses mit ihr oder
+  2. ihre Zahlungsfähigkeit und Zahlungswilligkeit durch Auskunfteien unter Einbeziehung von Informationen über Forderungen.
+- **Absatz 2** – Solche Wahrscheinlichkeitswerte dürfen nur erstellt oder verwendet werden, wenn
+  1. für ihre Erstellung **nicht** genutzt werden: besondere Kategorien personenbezogener Daten (Art. 9 Abs. 1 DSGVO), Alter, Geschlecht und Name der Person, Daten aus der Nutzung sozialer Netzwerke, Informationen über Zahlungseingänge und -ausgänge auf Bankkonten sowie Anschriftendaten,
+  2. sie keine minderjährige Person betreffen und
+  3. die genutzten Daten nach einem wissenschaftlich anerkannten mathematisch-statistischen Verfahren nachweisbar für die Berechnung erheblich sind und die Werte für keine anderen Zwecke verarbeitet werden.
+- **Absatz 3** – In Werte von Auskunfteien (Absatz 1 Nr. 2) dürfen nur fällige, nicht erbrachte Forderungen einfließen, die
+  1. durch ein rechtskräftiges oder vorläufig vollstreckbares Urteil festgestellt sind oder für die ein Schuldtitel nach § 794 ZPO vorliegt,
+  2. nach § 178 InsO festgestellt und im Prüfungstermin nicht bestritten wurden,
+  3. ausdrücklich anerkannt wurden,
+  4. nach mindestens **zwei** schriftlichen Mahnungen, deren erste mindestens **vier Wochen** zurückliegt, und vorheriger Unterrichtung über eine mögliche Berücksichtigung durch eine Auskunftei unbestritten geblieben sind oder
+  5. aus einem Vertrag stammen, der wegen Zahlungsrückständen fristlos gekündigt werden kann, wenn der Schuldner vorher über eine mögliche Berücksichtigung unterrichtet wurde.
+- **Absatz 4** – Wer Wahrscheinlichkeitswerte erstellt, muss der betroffenen Person auf Antrag innerhalb der Frist des Art. 12 Abs. 3 DSGVO in klarer und einfacher Sprache mitteilen: die genutzten Daten und Kriterien, die Gewichtung der Kriterien und Kriterienkategorien, die den Wert am stärksten beeinflussen, die Aussagekraft des konkreten Werts sowie die erstellten Werte und ihre Empfänger. Die dafür erforderlichen Informationen sind ein Jahr lang zu speichern.
+- **Absatz 5** – Gegenüber dem Verantwortlichen hat die betroffene Person bei Entscheidungen, die auf solchen Werten beruhen, das Recht auf Anfechtung, auf Darlegung des eigenen Standpunkts und auf Entscheidung durch eine natürliche Person.
+
+##### Wer ist betroffen?
+
+Unternehmen, die Scores für Vertragsentscheidungen erstellen oder verwenden, etwa Banken, Versandhändler, Vermieter oder Versicherungen, sowie Auskunfteien. Geschützt sind die bewerteten natürlichen Personen; Verbraucherverbände können Verstöße gegen § 37a mit Unterlassungsklagen verfolgen ([§ 2 Abs. 2 Nr. 14 UKlaG](https://www.gesetze-im-internet.de/uklag/__2.html)).
+
+##### Was ist nicht ausdrücklich geregelt?
+
+- Welche Verfahren als „wissenschaftlich anerkannt“ gelten und wie die Erheblichkeit der Daten nachzuweisen ist.
+- Wie mit Merkmalen umzugehen ist, die selbst nicht ausgeschlossen sind, aber mit ausgeschlossenen Daten wie Alter oder Geschlecht stark zusammenhängen (Stellvertretermerkmale); siehe [[fairness-metrics|Fairness-Metriken]].
+- Was für Scoring außerhalb von Art. 22 DSGVO gilt. § 37a ist keine Rechtsgrundlage für die Verarbeitung; nach Auffassung der Datenschutzkonferenz sind die Kataloge der Absätze 2 und 3 aber in die Interessenabwägung nach Art. 6 Abs. 1 Buchst. f DSGVO und in die Erforderlichkeitsprüfung nach Art. 6 Abs. 1 Buchst. b oder c DSGVO einzubeziehen ([DSK-Beschluss vom 26.11.2026](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf)).
+
+##### Was könnte das in der Praxis bedeuten?
+
+**Mögliche Umsetzung – keine gesetzlich vorgeschriebene Checkliste:**
+
+- Die Merkmale von Scoring-Modellen gegen den Ausschlusskatalog des Absatzes 2 prüfen, auch abgeleitete Merkmale wie Vornamen, Geburtsjahr oder Postleitzahl.
+- Für Machine-Learning-Modelle dokumentieren, dass jedes Merkmal nachweisbar für die Vorhersage erheblich ist, etwa durch Validierung auf Testdaten.
+- Auskünfte nach Absatz 4 vorbereiten: die einflussreichsten Kriterien und ihre Gewichtung für den einzelnen Score ausgeben können, etwa mit Verfahren der [[explainable-ai|erklärbaren KI]], und die Informationen ein Jahr lang vorhalten.
+- Ein Verfahren für Anfechtung und menschliche Entscheidung nach Absatz 5 einrichten und Minderjährige vor der Berechnung ausschließen.
+
+##### Ab wann gilt die Vorschrift?
+
+Gilt seit dem **20. November 2026**; eingefügt durch das Gesetz zur Umsetzung der Richtlinie (EU) 2023/2225 über Verbraucherkreditverträge und zur Regelung der Förderung klimaneutraler Mobilität ([§ 37a BDSG](https://www.gesetze-im-internet.de/bdsg_2018/__37a.html)).
 
 **Kapitel 3 – Pflichten der Verantwortlichen und Auftragsverarbeiter**
 
@@ -1073,6 +1102,8 @@ Regelt die Verarbeitung personenbezogener Daten für Zwecke staatlicher Auszeich
 | 2019 | Zweites Datenschutz-Anpassungs- und Umsetzungsgesetz EU; es hebt unter anderem die Schwelle für die Benennung von Datenschutzbeauftragten in nichtöffentlichen Stellen auf 20 Personen an (§ 38) |
 | 30. März 2023 | EuGH-Urteil C-34/21 zu einer hessischen Vorschrift, die wie § 26 Abs. 1 BDSG formuliert ist: solche nationalen Regeln für Beschäftigtendaten müssen die Anforderungen des Art. 88 Abs. 2 DSGVO erfüllen |
 | 7. Dezember 2023 | EuGH-Urteil C-634/21 (SCHUFA): Schon die Berechnung eines Bonitätsscores kann eine automatisierte Entscheidung nach Art. 22 DSGVO sein; das wirft Fragen zu § 31 BDSG auf |
+| 20. November 2026 | § 31 wird aufgehoben und durch § 37a (Scoring) ersetzt: eine Ausnahme von Art. 22 Abs. 1 DSGVO mit Ausschlusskatalog sowie Auskunfts- und Anfechtungsrechten |
+| 26. November 2026 | Beschlüsse der Datenschutzkonferenz zum Anwendungsbereich von § 37a und gegen Bonitätsprüfungen vor der Auswahl der Zahlart |
 
 ### Durchsetzung und Sanktionen
 
@@ -1080,6 +1111,7 @@ Regelt die Verarbeitung personenbezogener Daten für Zwecke staatlicher Auszeich
 - **Geldbußen nach der DSGVO**: Geldbußen nach Art. 83 DSGVO werden nach dem Gesetz über Ordnungswidrigkeiten (OWiG) mit Abweichungen verhängt (§ 41). Gegen öffentliche Stellen des Bundes werden keine Geldbußen verhängt (§ 43 Abs. 3).
 - **Eigene Bußgeldvorschriften** (§ 43): bis zu **50.000 Euro** für Verstöße gegen die Verbraucherkreditregeln des § 30.
 - **Strafvorschriften** (§ 42): bis zu **3 Jahre** Freiheitsstrafe für die wissentliche und gewerbsmäßige unbefugte Übermittlung oder Zugänglichmachung nicht allgemein zugänglicher Daten einer großen Zahl von Personen; bis zu **2 Jahre** für die unbefugte Verarbeitung oder das Erschleichen solcher Daten gegen Entgelt oder in Bereicherungs- oder Schädigungsabsicht. Die Tat wird nur auf Antrag verfolgt (§ 42 Abs. 3).
+- **Unterlassungsklagen**: Verbraucherverbände können Verstöße gegen §§ 30 und 37a verfolgen (§ 2 Abs. 2 Nr. 14 UKlaG).
 - **Klagen** (§ 44): Betroffene Personen können Verantwortliche und Auftragsverarbeiter am Ort einer Niederlassung oder an ihrem eigenen gewöhnlichen Aufenthaltsort verklagen.
 
 ### Verhältnis zu anderen Rechtsakten
@@ -1093,7 +1125,7 @@ Regelt die Verarbeitung personenbezogener Daten für Zwecke staatlicher Auszeich
 ### Bedeutung für die KI-Entwicklung
 
 - **Beschäftigtendaten** (§ 26): KI-Werkzeuge in Recruiting, Leistungsanalyse oder Mitarbeiterüberwachung verarbeiten Beschäftigtendaten; § 26 und Kollektivvereinbarungen regeln das, nach C-34/21 sind aber auch die allgemeinen Rechtsgrundlagen der DSGVO zu prüfen.
-- **Scoring** (§ 31): Modelle, die das künftige Verhalten einer Person für Vertragsentscheidungen vorhersagen, etwa Credit Scoring, müssen auf einem wissenschaftlich anerkannten mathematisch-statistischen Verfahren beruhen und dürfen nicht ausschließlich Anschriftendaten nutzen.
+- **Scoring** (§ 37a): Modelle, die das künftige Verhalten einer Person für Vertragsentscheidungen vorhersagen, etwa Credit Scoring, dürfen keine besonderen Kategorien personenbezogener Daten, kein Alter, Geschlecht oder Namen, keine Daten aus sozialen Netzwerken, Kontobewegungen oder Anschriften nutzen, müssen auf einem wissenschaftlich anerkannten mathematisch-statistischen Verfahren beruhen und auf Antrag erklärbar sein: Betroffene können die einflussreichsten Kriterien und ihre Gewichtung erfragen und eine Entscheidung durch einen Menschen verlangen.
 - **Automatisierte Entscheidungen** (§ 37): eine zusätzliche Ausnahme zu Art. 22 DSGVO, beschränkt auf Entscheidungen im Rahmen von Versicherungsverträgen.
 - **Besondere Kategorien und Forschung** (§§ 22, 27): Gesundheits- oder biometrische Daten dürfen für Forschung und Statistik ohne Einwilligung verarbeitet werden, wenn die Interessen des Verantwortlichen erheblich überwiegen und angemessene Schutzmaßnahmen bestehen; das betrifft das Training von Modellen mit solchen Daten, auch für [[bias-in-nlp|Bias-Analysen]] und [[fairness-metrics|Fairness-Tests]].
 - **Videoüberwachung** (§ 4): [[computer-vision|Computer Vision]] mit Kameras in öffentlich zugänglichen Räumen ist nur für die genannten Zwecke zulässig und muss erkennbar gemacht werden.
@@ -1102,3 +1134,10 @@ Regelt die Verarbeitung personenbezogener Daten für Zwecke staatlicher Auszeich
 ### Amtliche Quellen
 
 - [Bundesdatenschutzgesetz auf gesetze-im-internet.de](https://www.gesetze-im-internet.de/bdsg_2018/)
+- Beschlussempfehlung und Bericht des Bundestagsausschusses zum Gesetz zur Umsetzung der Richtlinie (EU) 2023/2225, mit § 37a und Begründung: [BT-Drs. 21/5381](https://dserver.bundestag.de/btd/21/053/2105381.pdf)
+- Beschlüsse der DSK vom 26. November 2026: [Anwendungsbereich von § 37a](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf) und [keine Bonitätsprüfung vor Auswahl der Zahlart](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf)
+
+### Aktualisierungen
+
+#### 2026-11-29 — DSK zu § 37a und zur Bonitätsprüfung vor der Zahlartwahl
+Die Datenschutzkonferenz hat am 26. November 2026 zwei Beschlüsse gefasst. Zu § 37a: Die Vorschrift ist eine Ausnahme vom Verbot des Art. 22 Abs. 1 DSGVO, aber keine Rechtsgrundlage; auch Scoring außerhalb von Art. 22 DSGVO braucht eine Rechtsgrundlage nach Art. 6 Abs. 1 DSGVO, und die Kataloge der Absätze 2 und 3 sind dabei in die Interessenabwägung oder Erforderlichkeitsprüfung einzubeziehen, unabhängig davon, ob das Scoring einer automatisierten Entscheidung dient. Zur sogenannten antizipierten Zahlartensteuerung: Eine Bonitätsprüfung, um erst anhand der Bonität zu entscheiden, welche Zahlarten angeboten werden, ist grundsätzlich unzulässig, im Laden wie online. Zulässig sein kann sie erst, wenn die Person eine Zahlart mit Ausfallrisiko gewählt hat, etwa Kauf auf Rechnung, Lastschrift oder Ratenkauf, und das ist ihr bei der Wahl transparent zu machen; eine Einwilligung über AGB genügt regelmäßig nicht. Auskunfteien müssen ihre Anfrageoptionen so gestalten, dass solche Vorabprüfungen möglichst ausgeschlossen sind, etwa mit konkreten Anfragegründen wie „Kauf auf Rechnung“ statt pauschal „Bonitätsprüfung“ ([Beschluss zu § 37a](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf); [Beschluss zur Zahlartensteuerung](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf)).

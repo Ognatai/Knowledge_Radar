@@ -13,6 +13,8 @@ sources:
 - https://eur-lex.europa.eu/eli/dir/2023/2225/oj/deu
 - https://eur-lex.europa.eu/eli/reg/2024/1689/oj/deu
 - https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0634
+- https://www.gesetze-im-internet.de/bdsg_2018/__37a.html
+- https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf
 ---
 
 ## EN
@@ -108,6 +110,11 @@ Lenders must check, document and justify a consumer's ability to repay before gr
 - Regulation (EU) 2024/1689 (AI Act), Annex III point 5(b). [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/deu)
 - CJEU, judgment of 7 December 2023, C-634/21 (SCHUFA Holding, Scoring). [EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0634)
 
+### Updates
+
+#### 2026-11-29 — New scoring rules in the BDSG
+Since 20 November 2026, together with the implementation of the new Consumer Credit Directive, § 37a BDSG has replaced § 31: decisions based solely on a score are permitted as an exception to Art. 22(1) GDPR if the score does not use special categories of personal data, age, sex, name, social network data, bank account transactions or address data, does not concern a minor and rests on a scientifically recognised method; data subjects can ask for the most influential criteria and their weighting and demand a decision by a human ([§ 37a BDSG](https://www.gesetze-im-internet.de/bdsg_2018/__37a.html); details in [[bdsg|BDSG]]). According to a resolution of the German data protection authorities of 26 November 2026, creditworthiness may in principle only be checked once the customer has chosen a payment method with a default risk, not beforehand to decide which payment methods to offer ([DSK resolution](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf); unofficial translation of the German texts).
+
 ## DE
 
 > **Wichtiger Hinweis:** LLM-generierte Zusammenfassung; kann unvollständig, veraltet oder falsch sein. Keine Rechtsberatung; verbindlich sind nur die amtlichen Texte.
@@ -200,3 +207,8 @@ Darlehensgeber müssen vor der Kreditvergabe die Rückzahlungsfähigkeit eines V
 - Richtlinie (EU) 2023/2225 über Verbraucherkreditverträge, Art. 18, 47, 48. [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2225/oj/deu)
 - Verordnung (EU) 2024/1689 (KI-Verordnung), Anhang III Nummer 5 Buchstabe b. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/deu)
 - EuGH, Urteil vom 7. Dezember 2023, C-634/21 (SCHUFA Holding, Scoring). [EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0634)
+
+### Aktualisierungen
+
+#### 2026-11-29 — Neue Scoring-Regeln im BDSG
+Seit dem 20. November 2026 ersetzt § 37a BDSG, zusammen mit der Umsetzung der neuen Verbraucherkreditrichtlinie, den bisherigen § 31: Entscheidungen, die allein auf einem Score beruhen, sind als Ausnahme von Art. 22 Abs. 1 DSGVO zulässig, wenn der Score keine besonderen Kategorien personenbezogener Daten, kein Alter, Geschlecht oder Namen und keine Daten aus sozialen Netzwerken, Kontobewegungen oder Anschriften nutzt, keine Minderjährigen betrifft und auf einem wissenschaftlich anerkannten Verfahren beruht; Betroffene können die einflussreichsten Kriterien und ihre Gewichtung erfragen und eine Entscheidung durch einen Menschen verlangen ([§ 37a BDSG](https://www.gesetze-im-internet.de/bdsg_2018/__37a.html); Einzelheiten unter [[bdsg|BDSG]]). Nach einem Beschluss der Datenschutzkonferenz vom 26. November 2026 darf die Bonität grundsätzlich erst geprüft werden, wenn die Person eine Zahlart mit Ausfallrisiko gewählt hat, nicht vorab, um zu entscheiden, welche Zahlarten angeboten werden ([DSK-Beschluss](https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf)).
