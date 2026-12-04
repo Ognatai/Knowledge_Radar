@@ -1,5 +1,5 @@
 version: 1
-note_sha256: 65e551e13ee4a60df344141fa659f8d0055b4e32af1dff1aa44256a59c35b8d5
+note_sha256: 6b61b4e6c947eb1a7af633ec937e03b2d78c626051eab27fce7e65550b703e81
 extracted_by: qwen3:30b-a3b, reviewed by claude
 discusses:
 - enisa

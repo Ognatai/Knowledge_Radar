@@ -8,6 +8,7 @@ sources:
 - https://arxiv.org/abs/1312.5602
 - https://arxiv.org/abs/1706.03741
 - https://arxiv.org/abs/2203.02155
+- http://jmlr.org/papers/v27/25-2392.html
 ---
 
 ## EN
@@ -100,6 +101,11 @@ Reinforcement learning learns a policy from rewards obtained through interaction
 - Christiano, P. et al. (2017). *Deep reinforcement learning from human preferences.* NeurIPS 2017. [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
 - Ouyang, L. et al. (2022). *Training language models to follow instructions with human feedback.* NeurIPS 2022. [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
 
+### Updates
+
+#### 2026-11-29 — Convergence rates for linear Q-learning
+The Robbins–Siegmund theorem is a standard tool for proving that stochastic approximation and RL algorithms converge, but it requires the zero-order (noise) term of an almost supermartingale to be summable. For algorithms whose associated ODE is not globally asymptotically stable, such as SARSA and Q-learning with linear function approximation, this term is only square-summable: linear SARSA chatters inside a ball instead of converging to a point, and linear Q-learning can diverge in general, although suitable behaviour policies and learning rates keep it bounded. Liu, Xie and Zhang add a mild assumption on the increments of the process under which square-summability suffices for almost sure convergence to a bounded set, together with almost sure convergence rates, high-probability concentration bounds and L^p convergence rates. Applied to linear Q-learning, this yields the first such rates, all for convergence to a bounded set rather than to a single solution (Liu, Xie & Zhang, 2026; JMLR 27(242); [JMLR](http://jmlr.org/papers/v27/25-2392.html)).
+
 ## DE
 
 > **Hinweis:** LLM-generierte Zusammenfassung auf Grundlage der angegebenen Quellen; sie kann unvollständig, veraltet oder falsch sein.
@@ -189,3 +195,8 @@ Reinforcement Learning lernt eine Strategie aus Belohnungen, die durch Interakti
 - Mnih, V. et al. (2013). *Playing Atari with Deep Reinforcement Learning.* [arXiv:1312.5602](https://arxiv.org/abs/1312.5602)
 - Christiano, P. et al. (2017). *Deep reinforcement learning from human preferences.* NeurIPS 2017. [arXiv:1706.03741](https://arxiv.org/abs/1706.03741)
 - Ouyang, L. et al. (2022). *Training language models to follow instructions with human feedback.* NeurIPS 2022. [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
+
+### Aktualisierungen
+
+#### 2026-11-29 — Konvergenzraten für lineares Q-Learning
+Das Robbins-Siegmund-Theorem ist ein Standardwerkzeug, um die Konvergenz von Verfahren der stochastischen Approximation und des RL zu beweisen, setzt aber voraus, dass der Term nullter Ordnung (das Rauschen) eines Beinahe-Supermartingals summierbar ist. Bei Algorithmen, deren zugehörige gewöhnliche Differentialgleichung nicht global asymptotisch stabil ist, etwa SARSA und Q-Learning mit linearer Funktionsapproximation, ist dieser Term nur quadratsummierbar: Lineares SARSA pendelt innerhalb einer Kugel, statt gegen einen Punkt zu konvergieren, und lineares Q-Learning kann im Allgemeinen divergieren, bleibt aber bei geeigneter Verhaltensstrategie und Lernrate beschränkt. Liu, Xie und Zhang ergänzen eine milde Annahme über die Zuwächse des Prozesses, unter der Quadratsummierbarkeit für fast sichere Konvergenz gegen eine beschränkte Menge genügt, zusammen mit fast sicheren Konvergenzraten, Konzentrationsschranken mit hoher Wahrscheinlichkeit und L^p-Konvergenzraten. Angewandt auf lineares Q-Learning ergeben sich die ersten solchen Raten, jeweils für die Konvergenz gegen eine beschränkte Menge und nicht gegen eine einzelne Lösung (Liu, Xie & Zhang, 2026; JMLR 27(242); [JMLR](http://jmlr.org/papers/v27/25-2392.html)).

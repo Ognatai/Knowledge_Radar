@@ -13,6 +13,7 @@ aliases:
 - BSI Act
 sources:
 - https://www.gesetze-im-internet.de/bsig_2025/
+- https://www.recht.bund.de/eli/bund/bgbl-1/2026/355
 ---
 
 ## EN
@@ -389,6 +390,11 @@ The KRITIS Umbrella Act's definitions of critical facility and critical service 
 
 - [BSIG on gesetze-im-internet.de (German)](https://www.gesetze-im-internet.de/bsig_2025/)
 
+### Updates
+
+#### 2026-11-29 — New Part 8 on the Cyber Resilience Act
+The Act implementing the Cyber Resilience Act of 20 November 2026 (BGBl. 2026 I Nr. 355) inserts a new Part 8 "Cybersecurity of products with digital elements": the BSI becomes the market surveillance authority (§ 65) and the notifying authority (§ 66) under the [[cyber-resilience-act|Cyber Resilience Act]] and supports the economic operators concerned (§ 67). The current provisions on fines (§ 65) become § 68 in a new Part 9, supplemented by rules on proceedings and competent authorities for fines under the CRA (§§ 69, 70); the application and transitional provisions (currently § 66) become § 71. The new tasks (§ 3(1), second sentence, nos. 30 and 31, § 5(3), second sentence, no. 6) and the rules on notification apply from 26 November 2026, the other amendments from 11 December 2027; this note still uses the numbering in force until then ([BGBl. 2026 I Nr. 355](https://www.recht.bund.de/eli/bund/bgbl-1/2026/355), Art. 1 and 4; unofficial translation of the German text).
+
 ## DE
 
 > **Wichtiger Hinweis:** Diese Seite ist eine LLM-generierte Zusammenfassung. Sie kann unvollständig, veraltet oder falsch sein. Sie ist keine Rechtsberatung und entfaltet keine rechtliche Wirkung; verbindlich ist allein der im Bundesgesetzblatt veröffentlichte Text.
@@ -762,3 +768,8 @@ Die Begriffe kritische Anlage und kritische Dienstleistung des KRITIS-Dachgesetz
 ### Amtliche Quellen
 
 - [BSIG auf gesetze-im-internet.de](https://www.gesetze-im-internet.de/bsig_2025/)
+
+### Aktualisierungen
+
+#### 2026-11-29 — Neuer Teil 8 zur Cyberresilienz-Verordnung
+Das Gesetz zur Durchführung der Cyberresilienz-Verordnung vom 20. November 2026 (BGBl. 2026 I Nr. 355) fügt einen neuen Teil 8 „Cybersicherheit von Produkten mit digitalen Elementen“ ein: Das BSI wird Marktüberwachungsbehörde (§ 65) und notifizierende Behörde (§ 66) nach der [[cyber-resilience-act|Cyberresilienz-Verordnung]] und unterstützt die betroffenen Wirtschaftsakteure (§ 67). Die bisherigen Bußgeldvorschriften (§ 65) werden zu § 68 in einem neuen Teil 9, ergänzt um Regeln zum Verfahren und zu den zuständigen Behörden für Geldbußen nach der CRA (§§ 69, 70); die Anwendungsbestimmungen und Übergangsregelungen (bisher § 66) werden zu § 71. Die neuen Aufgaben (§ 3 Abs. 1 Satz 2 Nr. 30 und 31, § 5 Abs. 3 Satz 2 Nr. 6) und die Regeln zur Notifizierung gelten seit dem 26. November 2026, die übrigen Änderungen ab dem 11. Dezember 2027; diese Notiz verwendet noch die bis dahin geltende Nummerierung ([BGBl. 2026 I Nr. 355](https://www.recht.bund.de/eli/bund/bgbl-1/2026/355), Art. 1 und 4).

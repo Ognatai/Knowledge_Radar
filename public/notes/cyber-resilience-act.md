@@ -15,6 +15,7 @@ sources:
 - https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng
 - https://eur-lex.europa.eu/eli/reg/2024/2847/oj/deu
 - https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng
+- https://www.recht.bund.de/eli/bund/bgbl-1/2026/355
 ---
 
 ## EN
@@ -394,6 +395,11 @@ Provides for entry into force on the twentieth day after publication and applica
 - Regulation (EU) 2024/2847, Official Journal: [English](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng) and [German](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/deu)
 - Regulation (EU) 2025/327 (European Health Data Space), Article 104: [English](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng)
 
+### Updates
+
+#### 2026-11-29 — German implementing act
+With the Act implementing the Cyber Resilience Act of 20 November 2026 (BGBl. 2026 I Nr. 355, promulgated on 25 November 2026), Germany designates the authorities for the CRA, mainly through a new Part 8 "Cybersecurity of products with digital elements" in the [[bsig|BSI Act]]. The [[bsi|Federal Office for Information Security (BSI)]] becomes the competent market surveillance authority (§ 65 BSIG new version), cooperates with the other market surveillance authorities and sets up a complaints office for consumers. It becomes the notifying authority, while the national accreditation body assesses and monitors conformity assessment bodies (§ 66), and it performs the CSIRT tasks under the CRA (§ 5(3), second sentence, no. 6). It supports economic operators, in particular small and medium-sized enterprises, and open-source software stewards, among other things with a regulatory sandbox for cyber resilience under Article 33(2) CRA (§ 67). Fines under Article 64(2) to (4) CRA follow the Administrative Offences Act, but § 17 of that Act on the amount of fines and § 30(1) and (2) on fines against legal persons do not apply (§ 69); the BSI imposes them, and no fines are imposed on public authorities and other public bodies (§ 70). The new tasks of the BSI (§ 3(1), second sentence, nos. 30 and 31, § 5(3), second sentence, no. 6), the rules on notification (§ 66) and consequential amendments to § 167 of the Telecommunications Act and § 5c(6) of the Energy Industry Act apply from 26 November 2026; the rest enters into force on 11 December 2027, when the CRA applies in general ([BGBl. 2026 I Nr. 355](https://www.recht.bund.de/eli/bund/bgbl-1/2026/355), Art. 1–4; unofficial translation of the German text).
+
 ## DE
 
 > **Wichtiger Hinweis:** Diese Seite ist eine LLM-generierte Zusammenfassung. Sie kann unvollständig, veraltet oder falsch sein. Sie ist keine Rechtsberatung und entfaltet keine rechtliche Wirkung; verbindlich sind allein die im Amtsblatt der Europäischen Union veröffentlichten Texte.
@@ -770,3 +776,8 @@ Regelt das Inkrafttreten am zwanzigsten Tag nach der Veröffentlichung und die G
 
 - Verordnung (EU) 2024/2847, Amtsblatt: [Englisch](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng) und [Deutsch](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/deu)
 - Verordnung (EU) 2025/327 (Europäischer Gesundheitsdatenraum), Artikel 104: [Englisch](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng)
+
+### Aktualisierungen
+
+#### 2026-11-29 — Deutsches Durchführungsgesetz
+Mit dem Gesetz zur Durchführung der Cyberresilienz-Verordnung vom 20. November 2026 (BGBl. 2026 I Nr. 355, verkündet am 25. November 2026) bestimmt Deutschland die Behörden für die CRA, vor allem durch einen neuen Teil 8 „Cybersicherheit von Produkten mit digitalen Elementen“ im [[bsig|BSI-Gesetz]]. Das [[bsi|Bundesamt für Sicherheit in der Informationstechnik (BSI)]] wird zuständige nationale Marktüberwachungsbehörde (§ 65 BSIG n. F.), arbeitet mit den übrigen Marktüberwachungsbehörden zusammen und richtet eine Beschwerdestelle für Verbraucher ein. Es wird notifizierende Behörde, während die nationale Akkreditierungsstelle Konformitätsbewertungsstellen bewertet und überwacht (§ 66), und nimmt die Aufgaben als CSIRT nach der CRA wahr (§ 5 Abs. 3 Satz 2 Nr. 6). Es unterstützt die betroffenen Wirtschaftsakteure, insbesondere kleine und mittlere Unternehmen, sowie Verwalter quelloffener Software, unter anderem mit einem Reallabor für Cyberresilienz nach Artikel 33 Absatz 2 CRA (§ 67). Für Geldbußen nach Artikel 64 Absatz 2 bis 4 CRA gilt das Gesetz über Ordnungswidrigkeiten, jedoch sind § 17 OWiG zur Höhe der Geldbuße und § 30 Abs. 1 und 2 OWiG zur Geldbuße gegen juristische Personen nicht anzuwenden (§ 69); Verwaltungsbehörde ist das BSI, und gegen Behörden und sonstige öffentliche Stellen werden keine Geldbußen verhängt (§ 70). Die neuen Aufgaben des BSI (§ 3 Abs. 1 Satz 2 Nr. 30 und 31, § 5 Abs. 3 Satz 2 Nr. 6), die Regeln zur Notifizierung (§ 66) sowie Folgeänderungen in § 167 TKG und § 5c Abs. 6 EnWG gelten seit dem 26. November 2026; im Übrigen tritt das Gesetz am 11. Dezember 2027 in Kraft, wenn die CRA allgemein gilt ([BGBl. 2026 I Nr. 355](https://www.recht.bund.de/eli/bund/bgbl-1/2026/355), Art. 1–4).
