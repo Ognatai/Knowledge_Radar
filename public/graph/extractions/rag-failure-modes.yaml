@@ -1,5 +1,5 @@
 version: 1
-note_sha256: 19fd01cadbd82bc286ba449867790941a4417e11108e30f30cb12131bbbf4caa
+note_sha256: f98c84a269fc3a76e6d97d1a51892019bbd00c890302b49f4eedeaeef7804165
 extracted_by: claude
 discusses:
 - retrieval-augmented-generation

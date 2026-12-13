@@ -9,6 +9,7 @@ sources:
 - https://arxiv.org/abs/2305.14627
 - https://doi.org/10.18653/2026.findings-emnlp.2222
 - https://arxiv.org/abs/2608.22872
+- https://doi.org/10.18653/2026.emnlp-main.395
 ---
 
 ## EN
@@ -113,6 +114,9 @@ Banerjee et al. have models return the supporting lines together with the answer
 #### 2026-12-13 — Spoken queries: richer retrieval amplifies ASR errors
 In spoken applications, queries pass through [[automatic-speech-recognition|automatic speech recognition]] before retrieval, so recognition errors enter the pipeline as a fixed upstream input. Bao tested four RAG configurations on HotpotQA, 2WikiMultiHopQA and MuSiQue with queries in four English accents synthesised by neural text-to-speech, against a clean-text oracle. The structurally richer configurations, entity-graph linking and iterative query reformulation, mostly kept a higher absolute F1, yet both amplified the errors: with both combined, the F1 gap between clean text and the accent with the highest word error rate was 36–67% larger than with naive dense retrieval, on all three benchmarks. In 87–96% of the degraded cases on 2WikiMultiHopQA, one or more entities of the query had been corrupted, and two lightweight fixes of the surface form left most of the gap in place (Bao, 2026; EMNLP 2026; [arXiv:2608.22872](https://arxiv.org/abs/2608.22872)).
 
+#### 2026-12-13 — Poisoning the corpus with trained generators
+Corpus poisoning injects a few crafted documents into the collection a retriever searches. VerTox treats writing such documents as reinforcement learning with verifiable rewards: compact LLMs are fine-tuned with rewards that combine ranking distortion with factual corruption. The generated documents reached near-perfect attack success rates, frequently ranking above the target documents across major neural ranking architectures and a proprietary commercial embedding model. They are fluent and have low perplexity, which makes them hard to detect, and they significantly degraded a downstream RAG application (Huang et al., 2026; EMNLP 2026; [doi:10.18653/2026.emnlp-main.395](https://doi.org/10.18653/2026.emnlp-main.395)); see [[retrieval-augmented-generation|Retrieval-Augmented Generation]].
+
 ## DE
 
 > **Hinweis:** LLM-generierte Zusammenfassung auf Grundlage der angegebenen Quellen; sie kann unvollständig, veraltet oder falsch sein.
@@ -214,3 +218,6 @@ Banerjee et al. lassen Modelle zusammen mit der Antwort die stützenden Zeilen a
 
 #### 2026-12-13 — Gesprochene Anfragen: aufwendigeres Retrieval verstärkt ASR-Fehler
 In Sprachanwendungen laufen Anfragen vor dem Retrieval durch die [[automatic-speech-recognition|automatische Spracherkennung]], sodass Erkennungsfehler als feste Vorgabe in die Pipeline gelangen. Bao testete vier RAG-Konfigurationen auf HotpotQA, 2WikiMultiHopQA und MuSiQue mit Anfragen in vier englischen Akzenten, synthetisiert per neuronalem Text-to-Speech, verglichen mit einem Orakel aus fehlerfreiem Text. Die strukturell reicheren Konfigurationen, Verknüpfung über einen Entitätsgraphen und iterative Umformulierung der Anfrage, behielten meist einen höheren absoluten F1-Wert, verstärkten aber beide die Fehler: Mit beiden kombiniert war der F1-Abstand zwischen fehlerfreiem Text und dem Akzent mit der höchsten Wortfehlerrate auf allen drei Benchmarks 36–67 % größer als mit naivem Dense Retrieval. In 87–96 % der verschlechterten Fälle auf 2WikiMultiHopQA war mindestens eine Entität der Anfrage verfälscht, und zwei einfache Korrekturen an der Oberflächenform ließen den größten Teil des Abstands bestehen (Bao, 2026; EMNLP 2026; [arXiv:2608.22872](https://arxiv.org/abs/2608.22872)).
+
+#### 2026-12-13 — Den Korpus mit trainierten Generatoren vergiften
+Beim Corpus Poisoning werden wenige präparierte Dokumente in die Sammlung eingeschleust, die ein Retriever durchsucht. VerTox behandelt das Verfassen solcher Dokumente als Reinforcement Learning mit überprüfbaren Belohnungen: Kompakte LLMs werden mit Belohnungen feinabgestimmt, die Verzerrung des Rankings mit inhaltlicher Verfälschung verbinden. Die erzeugten Dokumente erreichten nahezu vollständige Angriffserfolge und landeten über verbreitete neuronale Ranking-Architekturen und ein proprietäres kommerzielles Embedding-Modell hinweg häufig vor den Zieldokumenten. Sie sind flüssig formuliert und haben eine niedrige Perplexity, was sie schwer erkennbar macht, und sie verschlechterten eine nachgelagerte RAG-Anwendung deutlich (Huang et al., 2026; EMNLP 2026; [doi:10.18653/2026.emnlp-main.395](https://doi.org/10.18653/2026.emnlp-main.395)); siehe [[retrieval-augmented-generation|Retrieval-Augmented Generation]].
