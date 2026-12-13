@@ -12,6 +12,7 @@ so the next run skips them; a run that fails before that hands them on again.
 from __future__ import annotations
 
 import argparse
+import logging
 import re
 import sys
 from collections.abc import Callable
@@ -22,6 +23,8 @@ from app.agents.monitoring import feeds, semantic_scholar
 from app.agents.monitoring.config import ConfigError, FeedConfig, SourcesConfig, load_sources_config
 from app.agents.monitoring.findings import Finding, SeenStore, write_run
 from app.backend.knowledge_radar.watchlist import gap_topics
+
+log = logging.getLogger(__name__)
 
 
 @dataclass(frozen=True)
@@ -44,6 +47,16 @@ def _keyword_pattern(keyword: str) -> re.Pattern[str]:
 def _matches_any(finding: Finding, keywords: list[str]) -> bool:
     text = f"{finding.title} {finding.summary}"
     return any(_keyword_pattern(keyword).search(text) for keyword in keywords)
+
+
+def _fetched(label: str, batch: list[Finding]) -> list[Finding]:
+    log.info("%s: %d items", label, len(batch))
+    return batch
+
+
+def _failed(label: str, error: str) -> str:
+    log.info("%s: failed", label)
+    return error
 
 
 def collect_findings(
@@ -71,33 +84,36 @@ def collect_findings(
     scholar = config.semantic_scholar
     if scholar.venues:
         scholar_since = min(since, today - timedelta(days=scholar.lookback_days))
-        for phrase in phrases:
+        for number, phrase in enumerate(phrases, 1):
             query = semantic_scholar.ScholarQuery(phrase, scholar.venues, scholar_since, scholar.max_results_per_query)
+            label = f"Semantic Scholar {number}/{len(phrases)} ({phrase})"
             try:
-                batches.append((semantic_scholar.SOURCE_NAME, fetch_scholar(query), [], [], scholar_since))
+                batches.append((semantic_scholar.SOURCE_NAME, _fetched(label, fetch_scholar(query)), [], [], scholar_since))
             except Exception as exc:
-                errors.append(f"Semantic Scholar ({phrase}): {exc}")
-    for phrase in phrases:
+                errors.append(_failed(label, f"Semantic Scholar ({phrase}): {exc}"))
+    for number, phrase in enumerate(phrases, 1):
         query = feeds.ArxivQuery(phrase, config.arxiv.categories, config.arxiv.max_results_per_query)
+        label = f"arXiv {number}/{len(phrases)} ({phrase})"
         try:
-            batches.append(("arXiv", fetch_arxiv(query), [], [], since))
+            batches.append(("arXiv", _fetched(label, fetch_arxiv(query)), [], [], since))
         except Exception as exc:  # network and parse errors of one source must not stop the run
-            errors.append(f"arXiv ({phrase}): {exc}")
+            errors.append(_failed(label, f"arXiv ({phrase}): {exc}"))
     if config.daily_papers_top_per_day:
         # The API refuses days that have not ended in UTC (400 on 2026-11-01); today's
         # papers are still incomplete anyway, and the next run's window begins with today.
         day, last = since, today - timedelta(days=1)
         while day <= last:
+            label = f"Hugging Face Daily Papers ({day})"
             try:
-                batches.append(("Hugging Face Daily Papers", fetch_daily_papers(day, config.daily_papers_top_per_day), [], [], since))
+                batches.append(("Hugging Face Daily Papers", _fetched(label, fetch_daily_papers(day, config.daily_papers_top_per_day)), [], [], since))
             except Exception as exc:
-                errors.append(f"Hugging Face Daily Papers ({day}): {exc}")
+                errors.append(_failed(label, f"{label}: {exc}"))
             day += timedelta(days=1)
     for feed in config.rss:
         try:
-            batches.append((feed.name, fetch_feed(feed), feed.include_keywords, feed.exclude_keywords, since))
+            batches.append((feed.name, _fetched(feed.name, fetch_feed(feed)), feed.include_keywords, feed.exclude_keywords, since))
         except Exception as exc:
-            errors.append(f"{feed.name}: {exc}")
+            errors.append(_failed(feed.name, f"{feed.name}: {exc}"))
 
     findings: dict[str, Finding] = {}
     baseline: dict[str, Finding] = {}
@@ -146,6 +162,9 @@ def main() -> int:
     except ConfigError as exc:
         print(exc, file=sys.stderr)
         return 1
+    # Progress per fetch and per retry wait, so that minutes of waiting for a
+    # throttling source do not look like a hang (feeds.py, semantic_scholar.py).
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S", stream=sys.stdout)
     now = datetime.now().astimezone()
     seen = SeenStore()
     watchlist = gap_topics(local_config().private_repo_path, public_entities())

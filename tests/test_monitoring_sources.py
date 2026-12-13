@@ -1,6 +1,7 @@
 import gzip
 import io
 import json
+import logging
 import urllib.error
 from datetime import date, datetime, timezone
 
@@ -235,7 +236,8 @@ def test_collect_findings_filters_old_seen_duplicate_and_off_topic_items(tmp_pat
     assert result.errors == []
 
 
-def test_collect_findings_reports_failing_sources_and_continues(tmp_path):
+def test_collect_findings_reports_failing_sources_and_continues(tmp_path, caplog):
+    caplog.set_level(logging.INFO)
     config = load_sources_config(write_config(tmp_path))
 
     def fetch_feed(feed):
@@ -249,6 +251,9 @@ def test_collect_findings_reports_failing_sources_and_continues(tmp_path):
 
     assert result.findings == []
     assert result.errors == ["Lab blog: timeout"]
+    # Each fetch is reported as it happens, not only at the end of the step.
+    assert "Lab blog: failed" in caplog.messages
+    assert "Official journal: 0 items" in caplog.messages
 
 
 def test_keywords_match_whole_words_or_marked_word_starts(tmp_path):
@@ -463,6 +468,21 @@ def test_timeouts_are_retried_but_other_network_errors_are_not():
 
     with pytest.raises(urllib.error.URLError):
         fetch_with_retry("https://example.org/feed.xml", refused, sleep=lambda seconds: None)
+
+
+def test_retry_waits_are_logged_so_a_long_wait_does_not_look_like_a_hang(caplog):
+    caplog.set_level(logging.INFO)
+    calls = []
+
+    def fetch(url, timeout):
+        calls.append(url)
+        if len(calls) == 1:
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, io.BytesIO(b""))
+        return ARXIV_ATOM
+
+    fetch_arxiv(ArxivQuery("LLM agents", ["cs.CL"], 5), fetch=fetch, sleep=lambda seconds: None)
+
+    assert "export.arxiv.org: HTTP 429, retry 1 of 3 in 30 s" in caplog.messages
 
 
 def test_arxiv_retries_throttling_with_long_waits():

@@ -16,6 +16,7 @@ import gzip
 import hashlib
 import html
 import json
+import logging
 import re
 import time
 import urllib.error
@@ -31,6 +32,8 @@ from defusedxml.ElementTree import fromstring
 
 from app.agents.monitoring.config import FeedConfig
 from app.agents.monitoring.findings import Finding
+
+log = logging.getLogger(__name__)
 
 ARXIV_API = "https://export.arxiv.org/api/query"
 DAILY_PAPERS_API = "https://huggingface.co/api/daily_papers?date={day}"
@@ -261,9 +264,14 @@ def fetch_with_retry(
         except urllib.error.HTTPError as exc:
             if exc.code not in transient or last:
                 raise
+            reason = f"HTTP {exc.code}"
         except OSError as exc:  # URLError and TimeoutError; HTTPError is handled above
             if not _timed_out(exc) or last:
                 raise
+            reason = "timeout"
+        # Waits of minutes would otherwise leave the console silent (run of 2026-12-13).
+        host = urllib.parse.urlparse(url).hostname
+        log.info("%s: %s, retry %d of %d in %g s", host, reason, attempt + 1, len(waits), waits[attempt])
     raise AssertionError("unreachable")
 
 

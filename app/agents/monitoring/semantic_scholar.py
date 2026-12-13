@@ -15,6 +15,7 @@ is not proposed twice and the curator can read the full text.
 from __future__ import annotations
 
 import json
+import logging
 import time
 import urllib.error
 import urllib.parse
@@ -25,7 +26,9 @@ from datetime import date, datetime
 from app.agents.monitoring import feeds
 from app.agents.monitoring.findings import Finding
 
-BULK_SEARCH = "https://api.semanticscholar.org/graph/v1/paper/search/bulk"
+log = logging.getLogger(__name__)
+
+BULK_SEARCH ="https://api.semanticscholar.org/graph/v1/paper/search/bulk"
 FIELDS = "title,abstract,venue,publicationDate,year,authors,externalIds,url"
 SOURCE_NAME = "Semantic Scholar"
 REQUEST_SPACING_SECONDS = 1.5
@@ -106,6 +109,12 @@ def fetch_with_retry(
         except urllib.error.HTTPError as exc:
             if exc.code != 429 or attempt == len(RETRY_WAITS_SECONDS):
                 raise
+            log.info(
+                "Semantic Scholar: HTTP 429, retry %d of %d in %g s",
+                attempt + 1,
+                len(RETRY_WAITS_SECONDS),
+                RETRY_WAITS_SECONDS[attempt],
+            )
     raise AssertionError("unreachable")
 
 
