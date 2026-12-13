@@ -8,6 +8,7 @@ sources:
 - https://arxiv.org/abs/2405.07437
 - https://arxiv.org/abs/2312.10997
 - https://doi.org/10.1145/3805712.3809651
+- https://arxiv.org/abs/2608.24753
 ---
 
 ## EN
@@ -104,6 +105,9 @@ RAG evaluation enables comprehensive multi-dimensional assessment of retrieval a
 #### 2026-10-11 — RAG can amplify political bias
 An analysis of 16,254 C4 documents and 24,300 generated responses found a left-leaning and supportive stance bias that propagated from retrieval into generation. FAIR-RAG counters it with persona-based annotation by several LLMs, stance metadata in the vector database and a fairness step for each RAG stage; it improved rank fairness while context precision and faithfulness stayed at 0.97 and 0.99 or higher (You et al., 2026; SIGIR 2026; [doi:10.1145/3805712.3809651](https://doi.org/10.1145/3805712.3809651)); see [[bias-in-nlp|Bias in NLP]].
 
+#### 2026-12-13 — One Bayesian model for the whole pipeline
+The RAT models retrieval success, abstention and answer correctness jointly, factorised along the pipeline's information flow. It separates task success (whether the user received a correct answer) from whether the generator behaved appropriately given the retrieval outcome. Applied to 27 RAG configurations (three datasets, three retrievers, three generators), this conditional decomposition revealed substantial behavioural differences between systems that look equivalent under marginal metrics. When choosing what to annotate, labels of retrieval success were more informative than labels of task success for estimating whether the generator followed its policy. The model also takes [[llm-as-a-judge|LLM-as-a-judge]] verdicts as calibrated noisy observations, so a few human judgements can be combined with cheaper automated ones (von Däniken et al., 2026; EMNLP 2026; [arXiv:2608.24753](https://arxiv.org/abs/2608.24753)).
+
 ## DE
 
 > **Hinweis:** LLM-generierte Zusammenfassung auf Grundlage der angegebenen Quellen; sie kann unvollständig, veraltet oder falsch sein.
@@ -197,3 +201,6 @@ RAG-Bewertung ermöglicht eine umfassende mehrdimensionale Bewertung der Retriev
 
 #### 2026-10-11 — RAG kann politischen Bias verstärken
 Eine Analyse von 16.254 C4-Dokumenten und 24.300 erzeugten Antworten fand einen links geneigten und zustimmenden Bias, der sich vom Retrieval in die Generierung fortsetzte. FAIR-RAG begegnet dem mit Persona-basierter Annotation durch mehrere LLMs, Metadaten zur Haltung in der Vektordatenbank und einem Fairness-Schritt für jede RAG-Stufe; es verbesserte die Fairness der Rangfolge, während Context Precision und Faithfulness bei 0,97 bzw. 0,99 oder höher blieben (You et al., 2026; SIGIR 2026; [doi:10.1145/3805712.3809651](https://doi.org/10.1145/3805712.3809651)); siehe [[bias-in-nlp|Bias in NLP]].
+
+#### 2026-12-13 — Ein bayessches Modell für die ganze Pipeline
+The RAT modelliert Retrieval-Erfolg, Enthaltung und Korrektheit der Antwort gemeinsam, zerlegt entlang des Informationsflusses der Pipeline. Es trennt den Aufgabenerfolg (ob am Ende eine richtige Antwort steht) davon, ob sich der Generator angesichts des Retrieval-Ergebnisses angemessen verhalten hat. Angewandt auf 27 RAG-Konfigurationen (drei Datensätze, drei Retriever, drei Generatoren) zeigte diese bedingte Zerlegung deutliche Verhaltensunterschiede zwischen Systemen, die nach marginalen Metriken gleichwertig erscheinen. Bei der Wahl, was annotiert wird, waren Labels zum Retrieval-Erfolg für die Schätzung des angemessenen Generatorverhaltens aufschlussreicher als Labels zum Aufgabenerfolg. Das Modell nimmt außerdem Urteile von [[llm-as-a-judge|LLM-as-a-Judge]] als kalibrierte, verrauschte Beobachtungen auf, sodass sich wenige menschliche Urteile mit günstigeren automatischen kombinieren lassen (von Däniken et al., 2026; EMNLP 2026; [arXiv:2608.24753](https://arxiv.org/abs/2608.24753)).

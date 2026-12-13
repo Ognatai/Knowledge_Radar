@@ -9,6 +9,7 @@ sources:
 - https://arxiv.org/abs/2306.05685
 - https://arxiv.org/abs/2403.04132
 - https://doi.org/10.18653/v1/2026.acl-long.2058
+- https://arxiv.org/abs/2608.30188
 ---
 
 ## EN
@@ -109,6 +110,9 @@ No single benchmark captures what an LLM can do; reliable evaluation combines re
 #### 2026-10-11 — Agents fall short in de-idealised environments
 Most agent benchmarks offer pre-packaged tools and clean, fully specified inputs. AgentGym2 instead tests end-to-end procedures from real work: agents must discover tools by exploration, combine them for unseen tasks and cope with noisy and underspecified information. Across 15 proprietary and open models, even state-of-the-art systems such as Gemini and GPT-5 struggled, showing a substantial gap to the demands of real applications (Xi et al., 2026; ACL 2026; [doi:10.18653/v1/2026.acl-long.2058](https://doi.org/10.18653/v1/2026.acl-long.2058)); see [[agentic-ai|Agentic AI]].
 
+#### 2026-12-13 — Clinical agents under safety constraints
+Existing clinical benchmarks reduce the work of doctors to static predictions or to unconstrained Markov decision processes with coarse actions. GPAgentBench-2K, built from expert-validated records of real general-practice encounters, models primary care as a constrained Markov decision process: six basic clinical actions, a prior on the order in which they occur in the workflow, and safety-informed abstention as an outcome of its own. Across 16 current LLMs, performance dropped as the action space grew, and even the frontier models with the best diagnostic accuracy violated safety constraints in more than half of the high-risk cases. A constrained variant of GRPO did better than unconstrained reinforcement learning but stayed far from clinically acceptable safety (Chen et al., 2026; EMNLP 2026; [arXiv:2608.30188](https://arxiv.org/abs/2608.30188)); see [[agentic-ai|Agentic AI]].
+
 ## DE
 
 > **Hinweis:** LLM-generierte Zusammenfassung auf Grundlage der angegebenen Quellen; sie kann unvollständig, veraltet oder falsch sein.
@@ -206,3 +210,6 @@ Kein einzelner Benchmark erfasst, was ein LLM kann; eine zuverlässige Evaluatio
 
 #### 2026-10-11 — Agenten scheitern in nicht idealisierten Umgebungen
 Die meisten Agenten-Benchmarks bieten fertig verpackte Werkzeuge und saubere, vollständig spezifizierte Eingaben. AgentGym2 testet stattdessen durchgängige Abläufe aus echter Arbeit: Agenten müssen Werkzeuge durch Erkundung finden, sie für unbekannte Aufgaben kombinieren und mit verrauschten und unvollständigen Informationen umgehen. Über 15 proprietäre und offene Modelle hinweg taten sich selbst aktuelle Systeme wie Gemini und GPT-5 schwer, was eine deutliche Lücke zu den Anforderungen realer Anwendungen zeigt (Xi et al., 2026; ACL 2026; [doi:10.18653/v1/2026.acl-long.2058](https://doi.org/10.18653/v1/2026.acl-long.2058)); siehe [[agentic-ai|Agentic AI]].
+
+#### 2026-12-13 — Klinische Agenten unter Sicherheitsauflagen
+Bestehende klinische Benchmarks reduzieren ärztliche Arbeit auf statische Vorhersagen oder auf Markov-Entscheidungsprozesse ohne Nebenbedingungen mit groben Aktionen. GPAgentBench-2K, aufgebaut aus fachlich geprüften Aufzeichnungen echter hausärztlicher Behandlungen, bildet die Primärversorgung als Markov-Entscheidungsprozess mit Nebenbedingungen (Constrained MDP) ab: sechs grundlegende klinische Aktionen, eine Vorgabe für ihre Reihenfolge im Ablauf und sicherheitsbegründete Enthaltung als eigenes Ergebnis. Über 16 aktuelle LLMs sank die Leistung, je größer der Aktionsraum wurde, und selbst die Spitzenmodelle mit der besten Diagnosegenauigkeit verletzten in mehr als der Hälfte der Hochrisikofälle Sicherheitsauflagen. Eine Variante von GRPO mit Nebenbedingungen schnitt besser ab als Reinforcement Learning ohne Nebenbedingungen, blieb aber weit von klinisch akzeptabler Sicherheit entfernt (Chen et al., 2026; EMNLP 2026; [arXiv:2608.30188](https://arxiv.org/abs/2608.30188)); siehe [[agentic-ai|Agentic AI]].
