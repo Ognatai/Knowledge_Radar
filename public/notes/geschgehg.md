@@ -57,7 +57,7 @@ Defines a trade secret as information that is not generally known and therefore 
 
 #### § 3 — Permitted acts
 
-Allows a trade secret to be acquired in particular through independent discovery or creation, through observing, studying, disassembling or testing a product that is publicly available or lawfully possessed (reverse engineering) and through exercising employee rights.
+Allows a trade secret to be acquired in particular through independent discovery or creation, through observing, studying, disassembling or testing a product that is publicly available or lawfully possessed ([[reverse-engineering|reverse engineering]]) and through exercising employee rights.
 
 #### § 4 — Prohibited acts
 
@@ -219,7 +219,7 @@ Bestimmt als Geschäftsgeheimnis eine nicht allgemein bekannte und daher wirtsch
 
 #### § 3 – Erlaubte Handlungen
 
-Erlaubt die Erlangung eines Geschäftsgeheimnisses insbesondere durch eigenständige Entdeckung oder Schöpfung, durch Beobachten, Untersuchen, Rückbauen oder Testen öffentlich verfügbarer oder rechtmäßig besessener Produkte (Reverse Engineering) und durch Ausübung von Arbeitnehmerrechten.
+Erlaubt die Erlangung eines Geschäftsgeheimnisses insbesondere durch eigenständige Entdeckung oder Schöpfung, durch Beobachten, Untersuchen, Rückbauen oder Testen öffentlich verfügbarer oder rechtmäßig besessener Produkte ([[reverse-engineering|Reverse Engineering]]) und durch Ausübung von Arbeitnehmerrechten.
 
 #### § 4 – Handlungsverbote
 

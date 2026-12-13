@@ -1,0 +1,20 @@
+version: 1
+note_sha256: a915ae0c5f74c7b0f5a9f7d9254f52079b336a633dc01720dc9b7c7815ef3973
+extracted_by: claude (hand-labelled, 2026-12-13)
+discusses:
+- geschgehg
+- gpt
+- large-language-models
+- mcp-and-related-protocols
+- software-architecture
+- software-testing
+- urhg
+relations:
+- from: urhg
+  type: REGULATES
+  to: reverse-engineering
+  evidence: Reproducing the code or translating its form needs no consent if it is indispensable to obtain the information needed for the interoperability of an independently created program with other programs.
+- from: geschgehg
+  type: REGULATES
+  to: reverse-engineering
+  evidence: a trade secret may be acquired in particular by observing, studying, disassembling or testing a product that has been made publicly available

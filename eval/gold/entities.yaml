@@ -22,10 +22,6 @@ entities:
     type: Concept
     name_en: Trade secret
     name_de: Geschäftsgeheimnis
-  - id: reverse-engineering
-    type: Concept
-    name_en: Reverse engineering
-    name_de: Reverse Engineering
   - id: trade-secrets-directive
     type: Regulation
     name_en: Trade Secrets Directive (EU) 2016/943

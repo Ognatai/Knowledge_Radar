@@ -306,6 +306,7 @@ areas:
       - refactoring
       - kent-beck
       - code-smell
+      - reverse-engineering
     also:
       - scikit-learn
       - langchain-and-langgraph

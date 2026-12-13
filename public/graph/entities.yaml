@@ -49,14 +49,6 @@ entities:
   summary_de: Nach dem Geschäftsgeheimnisgesetz ist ein Geschäftsgeheimnis eine Information, die den Personen, die üblicherweise mit dieser Art von Informationen umgehen, weder allgemein bekannt noch ohne Weiteres zugänglich und daher von wirtschaftlichem Wert ist, die Gegenstand angemessener Geheimhaltungsmaßnahmen durch ihren rechtmäßigen Inhaber ist und bei der ein berechtigtes Interesse an der Geheimhaltung besteht (§ 2 Nr. 1 GeschGehG).
   sources:
   - https://www.gesetze-im-internet.de/geschgehg/
-- id: reverse-engineering
-  type: Concept
-  name_en: Reverse engineering
-  name_de: Reverse Engineering
-  summary_en: Under the German Trade Secrets Act, a trade secret may lawfully be obtained by observing, studying, disassembling or testing a product that has been made publicly available or that is lawfully in the possession of the person doing so, if that person is not under a duty to limit the acquisition of the trade secret (§ 3(1) No. 2 GeschGehG).
-  summary_de: Nach dem Geschäftsgeheimnisgesetz darf ein Geschäftsgeheimnis durch Beobachten, Untersuchen, Rückbauen oder Testen eines Produkts erlangt werden, das öffentlich verfügbar gemacht wurde oder sich im rechtmäßigen Besitz der handelnden Person befindet, sofern diese keiner Pflicht zur Beschränkung der Erlangung unterliegt (§ 3 Abs. 1 Nr. 2 GeschGehG).
-  sources:
-  - https://www.gesetze-im-internet.de/geschgehg/
 - id: trade-secrets-directive
   type: Regulation
   name_en: Trade Secrets Directive (EU) 2016/943
