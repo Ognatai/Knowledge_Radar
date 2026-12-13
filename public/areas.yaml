@@ -28,6 +28,7 @@ areas:
       - machine-translation
       - tokenisation
       - embeddings
+      - ai-and-the-economy
       - multimodal-models
       - memory-in-llms
       - natural-language-understanding
