@@ -392,14 +392,6 @@ entities:
   summary_de: Claude Code ist der KI-Programmierassistent von Anthropic, der Funktionen umsetzt, Fehler behebt und Entwicklungsaufgaben automatisiert und dabei über Dateien und Werkzeuge einer Codebasis hinweg arbeitet (Claude-Code-Dokumentation). Er läuft im Terminal, in IDE-Erweiterungen, als Desktop-App und im Web.
   sources:
   - https://docs.claude.com/en/docs/claude-code/overview
-- id: codex
-  type: Technology
-  name_en: Codex
-  name_de: Codex
-  summary_en: Codex is OpenAI's coding agent (Codex repository). The Codex CLI runs locally on a developer's computer; Codex is also available in code editors, as a desktop app and as a cloud-based agent (Codex Web).
-  summary_de: Codex ist der Programmieragent von OpenAI (Codex-Repository). Die Codex-CLI läuft lokal auf dem Rechner der Entwickler; Codex gibt es außerdem in Code-Editoren, als Desktop-App und als cloudbasierten Agenten (Codex Web).
-  sources:
-  - https://github.com/openai/codex
 - id: product-liability-directive-2024
   type: Regulation
   name_en: Product Liability Directive (EU) 2024/2853

@@ -61,7 +61,7 @@ Start with evaluation: run the agent on representative tasks, observe where it s
 
 #### Origin and variants
 
-Anthropic introduced Agent Skills in October 2025 and published them as an open standard in December 2025 (Anthropic, 2025c); the format is described in the specification (Agent Skills specification). By 2026, both Claude Code and Codex use the same SKILL.md format, and skills are one of the building blocks of agent loops, used to codify project knowledge that the agent would otherwise guess (Osmani, 2026b).
+Anthropic introduced Agent Skills in October 2025 and published them as an open standard in December 2025 (Anthropic, 2025c); the format is described in the specification (Agent Skills specification). By 2026, both Claude Code and [[codex|Codex]] use the same SKILL.md format, and skills are one of the building blocks of agent loops, used to codify project knowledge that the agent would otherwise guess (Osmani, 2026b).
 
 ### When to use it
 
@@ -157,7 +157,7 @@ Mit Evaluation beginnen: den Agenten an repräsentativen Aufgaben arbeiten lasse
 
 #### Ursprung und Varianten
 
-Anthropic führte Agent Skills im Oktober 2025 ein und veröffentlichte sie im Dezember 2025 als offenen Standard (Anthropic, 2025c); das Format ist in der Spezifikation beschrieben (Agent Skills specification). 2026 nutzen Claude Code und Codex dasselbe SKILL.md-Format, und Skills sind einer der Bausteine von Agentenschleifen, mit denen Projektwissen festgehalten wird, das der Agent sonst raten würde (Osmani, 2026b).
+Anthropic führte Agent Skills im Oktober 2025 ein und veröffentlichte sie im Dezember 2025 als offenen Standard (Anthropic, 2025c); das Format ist in der Spezifikation beschrieben (Agent Skills specification). 2026 nutzen Claude Code und [[codex|Codex]] dasselbe SKILL.md-Format, und Skills sind einer der Bausteine von Agentenschleifen, mit denen Projektwissen festgehalten wird, das der Agent sonst raten würde (Osmani, 2026b).
 
 ### Wann einsetzen
 

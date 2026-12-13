@@ -99,3 +99,5 @@ exclusions:
     model-risk-management: pipeline step comparing a new model on a test set, not bank model risk management
   rag-failure-modes:
     model-risk-management: embedding model evaluation, not bank model risk management
+  codex:
+    llm-guardrails: safety checks of MCP tools, not guardrails on LLM inputs and outputs

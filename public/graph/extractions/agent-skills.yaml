@@ -1,5 +1,5 @@
 version: 1
-note_sha256: e94f489ffe47ee64d88a2b2ee10f0eaa646cf1a309db5fb3797b12d527c651cf
+note_sha256: bc91db1c838015b5f69cb4a984e50561b2b2aea58e930b516205f3e5611b3e2f
 extracted_by: qwen3:30b-a3b, reviewed by claude
 discusses:
 - mcp-and-related-protocols

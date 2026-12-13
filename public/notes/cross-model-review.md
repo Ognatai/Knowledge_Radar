@@ -45,7 +45,7 @@ Panickssery et al. (2024) studied self-preference, the bias of an LLM evaluator 
 
 #### 2. Routing to a different model
 
-The multi-brain skill describes itself as a multi-LLM auto-router: the main assistant orchestrates and hands a sub-task to a different model only when that model fits the job better, and the user keeps working with one assistant (multi-brain skill). The roster of available models is configured by the user; the examples (Codex, Gemini and a local Ollama model) are placeholders (multi-brain skill). When the user asks for a check of work the assistant just produced, the review goes to a model from a different lineage; if no second lineage is installed, the assistant has to say so and re-derive the check from scratch instead of rubber-stamping (multi-brain skill). Gateways such as [[openrouter|OpenRouter]] make several model families available through one API.
+The multi-brain skill describes itself as a multi-LLM auto-router: the main assistant orchestrates and hands a sub-task to a different model only when that model fits the job better, and the user keeps working with one assistant (multi-brain skill). The roster of available models is configured by the user; the examples ([[codex|Codex]], Gemini and a local Ollama model) are placeholders (multi-brain skill). When the user asks for a check of work the assistant just produced, the review goes to a model from a different lineage; if no second lineage is installed, the assistant has to say so and re-derive the check from scratch instead of rubber-stamping (multi-brain skill). Gateways such as [[openrouter|OpenRouter]] make several model families available through one API.
 
 #### 3. Debate between models
 
@@ -135,7 +135,7 @@ Panickssery et al. (2024) untersuchten Self-Preference, die Neigung eines LLM-Be
 
 #### 2. Weiterleitung an ein anderes Modell
 
-Der multi-brain-Skill beschreibt sich als Multi-LLM-Auto-Router: Der Hauptassistent steuert und gibt eine Teilaufgabe nur dann an ein anderes Modell ab, wenn dieses besser dafür geeignet ist, und die Nutzenden arbeiten weiter mit einem Assistenten (multi-brain-Skill). Die verfügbaren Modelle legen die Nutzenden selbst fest; die Beispiele (Codex, Gemini und ein lokales Ollama-Modell) sind Platzhalter (multi-brain-Skill). Soll Arbeit geprüft werden, die der Assistent gerade erzeugt hat, geht das Review an ein Modell einer anderen Modellfamilie; ist keine zweite installiert, muss der Assistent das sagen und die Prüfung von Grund auf neu herleiten, statt sie einfach abzunicken (multi-brain-Skill). Gateways wie [[openrouter|OpenRouter]] machen mehrere Modellfamilien über eine API verfügbar.
+Der multi-brain-Skill beschreibt sich als Multi-LLM-Auto-Router: Der Hauptassistent steuert und gibt eine Teilaufgabe nur dann an ein anderes Modell ab, wenn dieses besser dafür geeignet ist, und die Nutzenden arbeiten weiter mit einem Assistenten (multi-brain-Skill). Die verfügbaren Modelle legen die Nutzenden selbst fest; die Beispiele ([[codex|Codex]], Gemini und ein lokales Ollama-Modell) sind Platzhalter (multi-brain-Skill). Soll Arbeit geprüft werden, die der Assistent gerade erzeugt hat, geht das Review an ein Modell einer anderen Modellfamilie; ist keine zweite installiert, muss der Assistent das sagen und die Prüfung von Grund auf neu herleiten, statt sie einfach abzunicken (multi-brain-Skill). Gateways wie [[openrouter|OpenRouter]] machen mehrere Modellfamilien über eine API verfügbar.
 
 #### 3. Debatte zwischen Modellen
 

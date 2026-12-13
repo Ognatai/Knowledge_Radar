@@ -19,7 +19,7 @@ sources:
 
 ### TL;DR
 
-OpenAI is an AI research and deployment company, founded in 2015 as a nonprofit with the mission "to ensure that artificial general intelligence benefits all of humanity" (OpenAI, n.d.-a). Since a restructuring announced on 28 October 2025, the nonprofit OpenAI Foundation controls the for-profit OpenAI Group PBC, a public benefit corporation that must advance the mission and consider the interests of all stakeholders (OpenAI, n.d.-a). OpenAI develops the [[gpt|GPT]] model family and [[chatgpt|ChatGPT]], introduced in November 2022, and offers its models through ChatGPT, Codex and an API platform; its Charter commits it to broadly distributed benefits, long-term safety, technical leadership and a cooperative orientation (OpenAI, n.d.-b; OpenAI, n.d.-c).
+OpenAI is an AI research and deployment company, founded in 2015 as a nonprofit with the mission "to ensure that artificial general intelligence benefits all of humanity" (OpenAI, n.d.-a). Since a restructuring announced on 28 October 2025, the nonprofit OpenAI Foundation controls the for-profit OpenAI Group PBC, a public benefit corporation that must advance the mission and consider the interests of all stakeholders (OpenAI, n.d.-a). OpenAI develops the [[gpt|GPT]] model family and [[chatgpt|ChatGPT]], introduced in November 2022, and offers its models through ChatGPT, [[codex|Codex]] and an API platform; its Charter commits it to broadly distributed benefits, long-term safety, technical leadership and a cooperative orientation (OpenAI, n.d.-b; OpenAI, n.d.-c).
 
 ### Key facts
 
@@ -65,7 +65,7 @@ OpenAI's GPT models and ChatGPT made large language models a mass product and se
 
 ### TL;DR
 
-OpenAI ist ein Unternehmen für KI-Forschung und -Bereitstellung, 2015 als gemeinnützige Organisation gegründet mit der Mission, „to ensure that artificial general intelligence benefits all of humanity“ (OpenAI, n.d.-a). Seit einer am 28. Oktober 2025 angekündigten Umstrukturierung kontrolliert die gemeinnützige OpenAI Foundation die gewinnorientierte OpenAI Group PBC, eine Public Benefit Corporation, die die Mission voranbringen und die Interessen aller Beteiligten berücksichtigen muss (OpenAI, n.d.-a). OpenAI entwickelt die [[gpt|GPT]]-Modellfamilie und [[chatgpt|ChatGPT]], eingeführt im November 2022, und bietet seine Modelle über ChatGPT, Codex und eine API-Plattform an; seine Charta verpflichtet es auf breit verteilten Nutzen, langfristige Sicherheit, technische Führung und eine kooperative Ausrichtung (OpenAI, n.d.-b; OpenAI, n.d.-c).
+OpenAI ist ein Unternehmen für KI-Forschung und -Bereitstellung, 2015 als gemeinnützige Organisation gegründet mit der Mission, „to ensure that artificial general intelligence benefits all of humanity“ (OpenAI, n.d.-a). Seit einer am 28. Oktober 2025 angekündigten Umstrukturierung kontrolliert die gemeinnützige OpenAI Foundation die gewinnorientierte OpenAI Group PBC, eine Public Benefit Corporation, die die Mission voranbringen und die Interessen aller Beteiligten berücksichtigen muss (OpenAI, n.d.-a). OpenAI entwickelt die [[gpt|GPT]]-Modellfamilie und [[chatgpt|ChatGPT]], eingeführt im November 2022, und bietet seine Modelle über ChatGPT, [[codex|Codex]] und eine API-Plattform an; seine Charta verpflichtet es auf breit verteilten Nutzen, langfristige Sicherheit, technische Führung und eine kooperative Ausrichtung (OpenAI, n.d.-b; OpenAI, n.d.-c).
 
 ### Eckdaten
 

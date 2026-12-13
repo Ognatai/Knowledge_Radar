@@ -100,6 +100,7 @@ areas:
       - loop-engineering
       - graph-engineering
       - vibe-coding
+      - codex
       - few-shot-prompting
       - multi-agent-systems
       - dialogflow-cx

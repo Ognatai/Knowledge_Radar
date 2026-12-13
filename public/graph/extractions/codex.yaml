@@ -1,0 +1,35 @@
+version: 1
+note_sha256: 87fea99afad7241b9c9c230e9c0320ca19fe122ef5a9590d007205a779a5ce35
+extracted_by: claude (hand-labelled, 2026-12-13)
+discusses:
+- openai
+- gpt
+- humaneval
+- agentic-ai
+- harness-engineering
+- context-window
+- context-engineering
+- mcp-and-related-protocols
+- agent-skills
+- git
+- reinforcement-learning
+- reverse-engineering
+- vibe-coding
+- refactoring
+relations:
+- from: codex
+  type: DEVELOPED_BY
+  to: openai
+  evidence: Codex is OpenAI's coding agent.
+- from: codex
+  type: BASED_ON
+  to: gpt
+  evidence: in 2021 Codex was a GPT model fine-tuned on public code from GitHub
+- from: humaneval
+  type: EVALUATES
+  to: codex
+  evidence: On HumanEval, Codex solved 28.8% of the problems with one sample
+- from: codex
+  type: IMPLEMENTS
+  to: agent-skills
+  evidence: Claude Code and Codex use the same SKILL.md format

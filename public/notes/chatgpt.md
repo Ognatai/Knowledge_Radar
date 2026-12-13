@@ -44,7 +44,7 @@ ChatGPT sometimes writes plausible-sounding but incorrect or nonsensical answers
 
 #### Origin and variants
 
-ChatGPT is a sibling model to InstructGPT, which is trained to follow an instruction in a prompt and give a detailed response; it was released as a step in OpenAI's iterative deployment, building on lessons from GPT-3 and Codex (OpenAI, 2022). The announcement notes that ChatGPT has evolved substantially since 2022 (OpenAI, 2022); the study by Urchs et al. (2023) covers GPT-3.5 and recommends exploring newer models, since other problems will arise with them. During its data collection, an unannounced update changed the responses to one prompt fundamentally, and OpenAI added a "continue response" button, before which responses could end mid-sentence or even mid-word (Urchs et al., 2023).
+ChatGPT is a sibling model to InstructGPT, which is trained to follow an instruction in a prompt and give a detailed response; it was released as a step in OpenAI's iterative deployment, building on lessons from GPT-3 and [[codex|Codex]] (OpenAI, 2022). The announcement notes that ChatGPT has evolved substantially since 2022 (OpenAI, 2022); the study by Urchs et al. (2023) covers GPT-3.5 and recommends exploring newer models, since other problems will arise with them. During its data collection, an unannounced update changed the responses to one prompt fundamentally, and OpenAI added a "continue response" button, before which responses could end mid-sentence or even mid-word (Urchs et al., 2023).
 
 ### Common usage
 
@@ -130,7 +130,7 @@ ChatGPT schreibt manchmal plausibel klingende, aber falsche oder unsinnige Antwo
 
 #### Herkunft und Varianten
 
-ChatGPT ist ein Schwestermodell von InstructGPT, das darauf trainiert ist, einer Anweisung in einem Prompt zu folgen und ausführlich zu antworten; es erschien als Schritt in OpenAIs schrittweiser Bereitstellung, aufbauend auf Erfahrungen mit GPT-3 und Codex (OpenAI, 2022). Die Ankündigung vermerkt, dass sich ChatGPT seit 2022 stark weiterentwickelt hat (OpenAI, 2022); die Studie von Urchs et al. (2023) behandelt GPT-3.5 und empfiehlt, neuere Modelle zu untersuchen, da bei ihnen andere Probleme auftreten werden. Während ihrer Datenerhebung änderte ein unangekündigtes Update die Antworten auf einen Prompt grundlegend, und OpenAI führte eine Schaltfläche „continue response“ ein, vor der Antworten mitten im Satz oder sogar mitten im Wort enden konnten (Urchs et al., 2023).
+ChatGPT ist ein Schwestermodell von InstructGPT, das darauf trainiert ist, einer Anweisung in einem Prompt zu folgen und ausführlich zu antworten; es erschien als Schritt in OpenAIs schrittweiser Bereitstellung, aufbauend auf Erfahrungen mit GPT-3 und [[codex|Codex]] (OpenAI, 2022). Die Ankündigung vermerkt, dass sich ChatGPT seit 2022 stark weiterentwickelt hat (OpenAI, 2022); die Studie von Urchs et al. (2023) behandelt GPT-3.5 und empfiehlt, neuere Modelle zu untersuchen, da bei ihnen andere Probleme auftreten werden. Während ihrer Datenerhebung änderte ein unangekündigtes Update die Antworten auf einen Prompt grundlegend, und OpenAI führte eine Schaltfläche „continue response“ ein, vor der Antworten mitten im Satz oder sogar mitten im Wort enden konnten (Urchs et al., 2023).
 
 ### Typische Verwendung
 

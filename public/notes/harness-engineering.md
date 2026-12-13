@@ -57,7 +57,7 @@ Long-running agents work in sessions without memory of earlier sessions. Without
 
 #### Origin and variants
 
-The term harness engineering was coined by Viv Trivedy and was widely discussed in 2026; products such as Claude Code, Cursor or Codex are harnesses around models (Osmani, 2026a). Earlier advice on designing tools and the agent-computer interface (Anthropic, 2024a) and harnesses for long-running agents (Anthropic, 2025b) describe the same idea; [[loop-engineering|Loop Engineering]] is described as one level above the harness.
+The term harness engineering was coined by Viv Trivedy and was widely discussed in 2026; products such as Claude Code, Cursor or [[codex|Codex]] are harnesses around models (Osmani, 2026a). Earlier advice on designing tools and the agent-computer interface (Anthropic, 2024a) and harnesses for long-running agents (Anthropic, 2025b) describe the same idea; [[loop-engineering|Loop Engineering]] is described as one level above the harness.
 
 ### When to use it
 
@@ -164,7 +164,7 @@ Lang laufende Agenten arbeiten in Sitzungen ohne Erinnerung an frühere Sitzunge
 
 #### Ursprung und Varianten
 
-Der Begriff Harness Engineering wurde von Viv Trivedy geprägt und 2026 breit diskutiert; Produkte wie Claude Code, Cursor oder Codex sind Harnesse um Modelle (Osmani, 2026a). Frühere Empfehlungen zur Gestaltung von Werkzeugen und der Schnittstelle zwischen Agent und Computer (Anthropic, 2024a) und Harnesse für lang laufende Agenten (Anthropic, 2025b) beschreiben dieselbe Idee; [[loop-engineering|Loop Engineering]] wird als Ebene oberhalb des Harness beschrieben.
+Der Begriff Harness Engineering wurde von Viv Trivedy geprägt und 2026 breit diskutiert; Produkte wie Claude Code, Cursor oder [[codex|Codex]] sind Harnesse um Modelle (Osmani, 2026a). Frühere Empfehlungen zur Gestaltung von Werkzeugen und der Schnittstelle zwischen Agent und Computer (Anthropic, 2024a) und Harnesse für lang laufende Agenten (Anthropic, 2025b) beschreiben dieselbe Idee; [[loop-engineering|Loop Engineering]] wird als Ebene oberhalb des Harness beschrieben.
 
 ### Wann einsetzen
 
