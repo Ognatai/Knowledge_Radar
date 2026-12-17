@@ -13,7 +13,7 @@ dependencies = [
     "fastapi>=0.110,<1.0",
     # FastAPI 0.165 needs opentelemetry-api>=1.44 without an upper bound; 1.46 changed
     # get_logger() and breaks every request (CI on 2026-12-04). Lift once FastAPI follows.
-    "opentelemetry-api>=1.44,<1.46",
+    "opentelemetry-api>=1.44,<1.47",
     "keyring>=25,<26",
     "langgraph>=1.2,<2",
     "mcp>=2.3,<3",
