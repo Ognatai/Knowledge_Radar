@@ -10,6 +10,7 @@ sources:
 - https://doi.org/10.1126/science.187.4175.398
 - https://miguelhernan.org/whatifbook
 - https://arxiv.org/abs/1703.06856
+- https://doi.org/10.3389/fgene.2019.00524
 - https://edoc.ub.uni-muenchen.de/36297/
 ---
 
@@ -49,7 +50,7 @@ In the potential-outcomes model, each unit has an outcome under treatment and an
 
 #### 3. Causal graphs and structural models
 
-Pearl (2009) describes causal inference with the structural causal model, which unifies other approaches and represents causal assumptions, for example as directed graphs of which variable influences which. Such graphs make confounding and selection bias visible (Hernán & Robins, 2020). All causal claims rest on assumptions that cannot be tested from data alone, and the tools address three kinds of questions: effects of interventions, probabilities of counterfactuals, and direct and indirect effects (Pearl, 2009).
+Pearl (2009) describes causal inference with the structural causal model, which unifies other approaches and represents causal assumptions, for example as directed graphs of which variable influences which. Such graphs make confounding and selection bias visible (Hernán & Robins, 2020). All causal claims rest on assumptions that cannot be tested from data alone, and the tools address three kinds of questions: effects of interventions, probabilities of counterfactuals, and direct and indirect effects (Pearl, 2009). Where the graph is not known, [[causal-discovery|causal discovery]] can derive candidates from observational data, again under assumptions (Glymour et al., 2019).
 
 #### 4. Randomised experiments
 
@@ -111,6 +112,7 @@ Causal inference estimates what would happen under an intervention, which requir
 - Bickel, P. J., Hammel, E. A. & O'Connell, J. W. (1975). *Sex Bias in Graduate Admissions: Data from Berkeley.* Science 187(4175). [doi:10.1126/science.187.4175.398](https://doi.org/10.1126/science.187.4175.398)
 - Hernán, M. A. & Robins, J. M. (2020). *Causal Inference: What If.* Chapman & Hall/CRC. [book website](https://miguelhernan.org/whatifbook)
 - Kusner, M. J. et al. (2017). *Counterfactual Fairness.* NeurIPS 2017. [arXiv:1703.06856](https://arxiv.org/abs/1703.06856)
+- Glymour, C., Zhang, K. & Spirtes, P. (2019). *Review of Causal Discovery Methods Based on Graphical Models.* Frontiers in Genetics 10. [doi:10.3389/fgene.2019.00524](https://doi.org/10.3389/fgene.2019.00524)
 - Urchs, S. (2025). *Detecting Gender Discrimination in Natural Language Processing.* Dissertation, Ludwig-Maximilians-Universität München. [LMU edoc](https://edoc.ub.uni-muenchen.de/36297/)
 
 ## DE
@@ -149,7 +151,7 @@ Im Modell der potenziellen Ergebnisse (Potential Outcomes) hat jede Einheit ein 
 
 #### 3. Kausale Graphen und Strukturmodelle
 
-Pearl (2009) beschreibt kausale Inferenz mit dem strukturellen Kausalmodell, das andere Ansätze vereint und kausale Annahmen darstellt, etwa als gerichtete Graphen, welche Variable welche beeinflusst. Solche Graphen machen Confounding und Selektionsverzerrung sichtbar (Hernán & Robins, 2020). Alle kausalen Aussagen beruhen auf Annahmen, die sich allein aus Daten nicht prüfen lassen, und die Werkzeuge beantworten drei Arten von Fragen: Effekte von Interventionen, Wahrscheinlichkeiten kontrafaktischer Aussagen sowie direkte und indirekte Effekte (Pearl, 2009).
+Pearl (2009) beschreibt kausale Inferenz mit dem strukturellen Kausalmodell, das andere Ansätze vereint und kausale Annahmen darstellt, etwa als gerichtete Graphen, welche Variable welche beeinflusst. Solche Graphen machen Confounding und Selektionsverzerrung sichtbar (Hernán & Robins, 2020). Alle kausalen Aussagen beruhen auf Annahmen, die sich allein aus Daten nicht prüfen lassen, und die Werkzeuge beantworten drei Arten von Fragen: Effekte von Interventionen, Wahrscheinlichkeiten kontrafaktischer Aussagen sowie direkte und indirekte Effekte (Pearl, 2009). Ist der Graph nicht bekannt, kann [[causal-discovery|Causal Discovery]] Kandidaten aus Beobachtungsdaten ableiten, ebenfalls unter Annahmen (Glymour et al., 2019).
 
 #### 4. Randomisierte Experimente
 
@@ -211,4 +213,5 @@ Kausale Inferenz schätzt, was unter einer Intervention geschähe; dafür brauch
 - Bickel, P. J., Hammel, E. A. & O'Connell, J. W. (1975). *Sex Bias in Graduate Admissions: Data from Berkeley.* Science 187(4175). [doi:10.1126/science.187.4175.398](https://doi.org/10.1126/science.187.4175.398)
 - Hernán, M. A. & Robins, J. M. (2020). *Causal Inference: What If.* Chapman & Hall/CRC. [book website](https://miguelhernan.org/whatifbook)
 - Kusner, M. J. et al. (2017). *Counterfactual Fairness.* NeurIPS 2017. [arXiv:1703.06856](https://arxiv.org/abs/1703.06856)
+- Glymour, C., Zhang, K. & Spirtes, P. (2019). *Review of Causal Discovery Methods Based on Graphical Models.* Frontiers in Genetics 10. [doi:10.3389/fgene.2019.00524](https://doi.org/10.3389/fgene.2019.00524)
 - Urchs, S. (2025). *Detecting Gender Discrimination in Natural Language Processing.* Dissertation, Ludwig-Maximilians-Universität München. [LMU edoc](https://edoc.ub.uni-muenchen.de/36297/)

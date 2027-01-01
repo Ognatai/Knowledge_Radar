@@ -1,5 +1,5 @@
 version: 1
-note_sha256: 45613efd6b3bf7be5e7a8896b4c6db1d40f6101f963afc4bb23f19ee64569fa6
+note_sha256: 42e2f74724dbe202cb76448b366863ad009efc26a07d46eaa282ad465c2d76f7
 extracted_by: claude
 discusses:
 - react
@@ -23,6 +23,7 @@ discusses:
 - classification-metrics
 - browsesafe-plus-plus
 - attention-tracker
+- agentdojo
 relations:
 - from: houyi
   type: IS_EXAMPLE_OF
@@ -44,3 +45,7 @@ relations:
   type: EVALUATES
   to: prompt-injection
   evidence: The benchmark BrowseSafe++ pairs each of 38,675 attacked pages with the same page without the injection
+- from: agentdojo
+  type: EVALUATES
+  to: prompt-injection
+  evidence: AgentDojo (Debenedetti et al., 2024) instead lets agents call several tools in a stateful environment that can be extended with new tasks, attacks and defences

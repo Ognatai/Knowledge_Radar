@@ -5428,3 +5428,108 @@ entities:
   summary_de: Snowflake ist ein als Cloud-Dienst angebotenes Data Warehouse, das Speicher und Rechenleistung trennt. Tabellen liegen als unveränderliche, spaltenweise gruppierte und komprimierte Dateien in Amazon S3, und Abfragen laufen auf virtuellen Warehouses, Clustern von Rechenknoten, die sich erzeugen, in der Größe ändern oder abschalten lassen, ohne die Daten zu berühren (Dageville et al., 2016). Es unterstützt ANSI-SQL, ACID-Transaktionen und halbstrukturierte Daten und nutzt Min-Max-Pruning statt vom Nutzer angelegter Indizes.
   sources:
   - https://info.snowflake.net/rs/252-RFO-227/images/Snowflake_SIGMOD.pdf
+- id: pc-algorithm
+  type: Method
+  name_en: PC algorithm
+  name_de: PC-Algorithmus
+  summary_en: 'The PC algorithm is a constraint-based method for causal discovery: it starts with a fully connected graph, removes edges between variables that test as conditionally independent and then orients as many edges as possible (Glymour et al., 2019). It assumes that there are no hidden common causes and returns a class of graphs with the same independencies rather than a single graph.'
+  summary_de: 'Der PC-Algorithmus ist ein constraint-basiertes Verfahren für Causal Discovery: Er beginnt mit einem vollständig verbundenen Graphen, entfernt Kanten zwischen Variablen, die sich im Test als bedingt unabhängig erweisen, und richtet dann so viele Kanten wie möglich aus (Glymour et al., 2019). Er setzt voraus, dass es keine verborgenen gemeinsamen Ursachen gibt, und liefert eine Klasse von Graphen mit denselben Unabhängigkeiten statt eines einzelnen Graphen.'
+  sources:
+  - https://doi.org/10.3389/fgene.2019.00524
+- id: greedy-equivalence-search
+  type: Method
+  name_en: Greedy Equivalence Search (GES)
+  name_de: Greedy Equivalence Search (GES)
+  aliases:
+  - GES
+  summary_en: Greedy Equivalence Search (GES) is a score-based method for causal discovery that starts with an empty graph, adds the edges that improve a score the most and then removes unnecessary ones (Glymour et al., 2019). Chickering (2002) proved that this two-phase search finds the right structure in the limit of large samples if the distribution can be represented perfectly by a directed acyclic graph.
+  summary_de: Greedy Equivalence Search (GES) ist ein score-basiertes Verfahren für Causal Discovery, das mit einem leeren Graphen beginnt, die Kanten hinzufügt, die eine Bewertung am stärksten verbessern, und danach überflüssige entfernt (Glymour et al., 2019). Chickering (2002) bewies, dass diese zweiphasige Suche im Grenzfall großer Stichproben die richtige Struktur findet, sofern sich die Verteilung durch einen gerichteten azyklischen Graphen perfekt darstellen lässt.
+  sources:
+  - https://www.jmlr.org/papers/v3/chickering02b.html
+  - https://doi.org/10.3389/fgene.2019.00524
+- id: lingam
+  type: Method
+  name_en: LiNGAM
+  name_de: LiNGAM
+  aliases:
+  - Linear Non-Gaussian Acyclic Model
+  summary_en: LiNGAM (Linear Non-Gaussian Acyclic Model) discovers the complete causal structure of continuous data if the relations are linear, there are no unobserved confounders and the disturbances are non-Gaussian (Shimizu et al., 2006). It relies on independent component analysis and needs no prior knowledge of the order of the variables.
+  summary_de: LiNGAM (Linear Non-Gaussian Acyclic Model) bestimmt die vollständige kausale Struktur stetiger Daten, wenn die Zusammenhänge linear sind, keine unbeobachteten Störfaktoren vorliegen und die Störterme nicht gaußverteilt sind (Shimizu et al., 2006). Es beruht auf Independent Component Analysis und braucht kein Vorwissen über die Reihenfolge der Variablen.
+  sources:
+  - https://www.jmlr.org/papers/v7/shimizu06a.html
+- id: notears
+  type: Method
+  name_en: NOTEARS
+  name_de: NOTEARS
+  summary_en: 'NOTEARS learns the structure of directed acyclic graphs by continuous optimisation: a smooth and exact characterisation of acyclicity replaces the combinatorial search over graphs, so that standard numerical algorithms can solve the problem (Zheng et al., 2018).'
+  summary_de: 'NOTEARS lernt die Struktur gerichteter azyklischer Graphen durch kontinuierliche Optimierung: Eine glatte und exakte Beschreibung der Zyklenfreiheit ersetzt die kombinatorische Suche über Graphen, sodass numerische Standardverfahren das Problem lösen können (Zheng et al., 2018).'
+  sources:
+  - https://arxiv.org/abs/1803.01422
+- id: x3dh
+  type: Technology
+  name_en: X3DH
+  name_de: X3DH
+  aliases:
+  - Extended Triple Diffie-Hellman
+  summary_en: X3DH (Extended Triple Diffie-Hellman) is a key agreement protocol with which two parties establish a shared secret even if one of them is offline and has only published keys on a server (Marlinspike & Perrin, 2016). It provides mutual authentication based on public keys, forward secrecy and cryptographic deniability.
+  summary_de: X3DH (Extended Triple Diffie-Hellman) ist ein Protokoll zur Schlüsselvereinbarung, mit dem zwei Beteiligte ein gemeinsames Geheimnis erzeugen, auch wenn eine Seite offline ist und nur Schlüssel auf einem Server hinterlegt hat (Marlinspike & Perrin, 2016). Es bietet gegenseitige Authentifizierung über öffentliche Schlüssel, Forward Secrecy und kryptografische Abstreitbarkeit.
+  sources:
+  - https://signal.org/docs/specifications/x3dh/
+- id: pqxdh
+  type: Technology
+  name_en: PQXDH
+  name_de: PQXDH
+  aliases:
+  - Post-Quantum Extended Diffie-Hellman
+  summary_en: PQXDH (Post-Quantum Extended Diffie-Hellman) is Signal's key agreement protocol for asynchronous settings that adds a post-quantum key encapsulation mechanism and thereby provides post-quantum forward secrecy (Kret & Schmidt, 2024). Mutual authentication still relies on the hardness of the discrete logarithm problem in the current revision.
+  summary_de: PQXDH (Post-Quantum Extended Diffie-Hellman) ist Signals Protokoll zur Schlüsselvereinbarung für asynchrone Umgebungen, das ein Post-Quanten-Verfahren zur Schlüsselkapselung ergänzt und damit Forward Secrecy auch gegenüber Quantencomputern bietet (Kret & Schmidt, 2024). Die gegenseitige Authentifizierung beruht in der aktuellen Revision weiterhin auf dem diskreten Logarithmusproblem.
+  sources:
+  - https://signal.org/docs/specifications/pqxdh/
+- id: double-ratchet
+  type: Technology
+  name_en: Double Ratchet
+  name_de: Double Ratchet
+  aliases:
+  - Double Ratchet algorithm
+  summary_en: The Double Ratchet is an algorithm with which two parties exchange encrypted messages based on a shared secret; it derives a new key for every message and mixes in fresh Diffie-Hellman results (Perrin et al., 2025). Earlier keys therefore cannot be calculated from later ones, and security can recover after a compromise. Revision 4 of the specification adds a post-quantum variant, the Triple Ratchet.
+  summary_de: Der Double Ratchet ist ein Algorithmus, mit dem zwei Beteiligte auf Basis eines gemeinsamen Geheimnisses verschlüsselte Nachrichten austauschen; er leitet für jede Nachricht einen neuen Schlüssel ab und mischt frische Diffie-Hellman-Ergebnisse ein (Perrin et al., 2025). Frühere Schlüssel lassen sich daher nicht aus späteren berechnen, und die Sicherheit kann sich nach einer Kompromittierung erholen. Revision 4 der Spezifikation ergänzt eine Post-Quanten-Variante, den Triple Ratchet.
+  sources:
+  - https://signal.org/docs/specifications/doubleratchet/
+- id: messaging-layer-security
+  type: Technology
+  name_en: Messaging Layer Security (MLS)
+  name_de: Messaging Layer Security (MLS)
+  aliases:
+  - MLS
+  summary_en: Messaging Layer Security (MLS) is an IETF standard for establishing keys in encrypted group chats with two to thousands of members (RFC 9420). It arranges the members' keys in a tree, which makes it efficient to renew keys or remove members, and provides forward secrecy and post-compromise security.
+  summary_de: Messaging Layer Security (MLS) ist ein IETF-Standard zur Schlüsselvereinbarung in verschlüsselten Gruppenchats mit zwei bis zu Tausenden Mitgliedern (RFC 9420). Er ordnet die Schlüssel der Mitglieder in einem Baum an, wodurch sich Schlüssel effizient erneuern und Mitglieder effizient entfernen lassen, und bietet Forward Secrecy und Post-Compromise Security.
+  sources:
+  - https://www.rfc-editor.org/rfc/rfc9420
+- id: agentdojo
+  type: Dataset
+  name_en: AgentDojo
+  name_de: AgentDojo
+  summary_en: AgentDojo is an extensible environment for evaluating prompt injection attacks on LLM agents and defences against them, with 97 realistic tasks and 629 security test cases in its first version (Debenedetti et al., 2024). Models at the time failed many tasks even without attacks, and existing attacks broke some security properties but not all.
+  summary_de: AgentDojo ist eine erweiterbare Umgebung zur Evaluation von Prompt-Injection-Angriffen auf LLM-Agenten und der Abwehr dagegen, mit 97 realistischen Aufgaben und 629 Sicherheitstestfällen in der ersten Version (Debenedetti et al., 2024). Damalige Modelle scheiterten an vielen Aufgaben auch ohne Angriff, und bestehende Angriffe verletzten einige, aber nicht alle Sicherheitseigenschaften.
+  sources:
+  - https://arxiv.org/abs/2406.13352
+- id: a-mem
+  type: Method
+  name_en: A-Mem
+  name_de: A-Mem
+  aliases:
+  - Agentic Memory
+  summary_en: 'A-Mem is a memory system for LLM agents modelled on the Zettelkasten method: each memory becomes a note with a contextual description, keywords and tags and is linked to related notes (Xu et al., 2025). New memories can trigger updates to existing ones, so the organisation evolves with use.'
+  summary_de: 'A-Mem ist ein Gedächtnissystem für LLM-Agenten nach dem Vorbild der Zettelkasten-Methode: Jede Erinnerung wird zu einer Notiz mit Kontextbeschreibung, Schlüsselwörtern und Tags und mit verwandten Notizen verknüpft (Xu et al., 2025). Neue Erinnerungen können bestehende aktualisieren, sodass sich die Ordnung mit der Nutzung weiterentwickelt.'
+  sources:
+  - https://arxiv.org/abs/2502.12110
+- id: expel
+  type: Method
+  name_en: ExpeL
+  name_de: ExpeL
+  aliases:
+  - Experiential Learning agent
+  summary_en: 'ExpeL is an LLM agent that learns from experience without changing model weights: it gathers experiences on training tasks, extracts knowledge from them in natural language and recalls these insights and past experiences at inference time (Zhao et al., 2023). Its performance improved as it accumulated experience.'
+  summary_de: 'ExpeL ist ein LLM-Agent, der aus Erfahrung lernt, ohne Modellgewichte zu ändern: Er sammelt Erfahrungen bei Trainingsaufgaben, gewinnt daraus Wissen in natürlicher Sprache und ruft diese Erkenntnisse und frühere Erfahrungen bei der Inferenz ab (Zhao et al., 2023). Seine Leistung stieg mit zunehmender Erfahrung.'
+  sources:
+  - https://arxiv.org/abs/2308.10144

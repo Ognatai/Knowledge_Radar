@@ -1,5 +1,5 @@
 version: 1
-note_sha256: 44a1fef1f7a7d651b9a1fc791fe49b14e6fe04ff0363aba150eae1a9b0405551
+note_sha256: 4b2958d6dc78b67f2baba6bf2cc71759e480506b5ff43fd2e6dd212128d7823d
 extracted_by: claude (hand-labelled, 2026-10-18)
 discusses:
 - attention-and-transformers
@@ -33,6 +33,7 @@ discusses:
 - humaneval
 - mmlu
 - context-window
+- a-mem
 relations:
 - from: memorybank
   type: IS_EXAMPLE_OF
@@ -70,3 +71,7 @@ relations:
   type: BASED_ON
   to: dense-passage-retrieval
   evidence: a dual-tower dense retriever similar to Dense Passage Retrieval
+- from: a-mem
+  type: IS_EXAMPLE_OF
+  to: memory-in-llms
+  evidence: each new memory becomes a note with a contextual description, keywords and tags

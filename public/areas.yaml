@@ -214,6 +214,7 @@ areas:
       - scikit-learn
       - model-comparison
       - causal-inference
+      - causal-discovery
       - time-series-analysis
       - overfitting
       - bias-variance-tradeoff
@@ -292,6 +293,7 @@ areas:
       - experiment-tracking
       - data-pipelines
       - api-authentication
+      - end-to-end-encryption
       - asynchronous-apis
       - monitoring-and-alerting
       - ci-cd

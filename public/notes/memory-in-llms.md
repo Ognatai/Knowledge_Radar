@@ -17,6 +17,7 @@ sources:
 - https://arxiv.org/abs/2310.08560
 - https://arxiv.org/abs/2305.10250
 - https://arxiv.org/abs/2304.03442
+- https://arxiv.org/abs/2502.12110
 - https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
 ---
 
@@ -63,6 +64,7 @@ Agents store what happened in earlier sessions outside the model and retrieve it
 - **MemGPT** applies virtual context management, inspired by hierarchical memory in operating systems: the LLM manages memory tiers and moves data between fast and slow memory, using interrupts to manage control flow, so that it can analyse documents far larger than its context window and hold multi-session conversations (Packer et al., 2023).
 - **MemoryBank** consists of a memory storage, a memory retriever and a memory updater. The storage holds conversation records with timestamps, hierarchical summaries of past events and an evolving profile of the user's personality; the retriever encodes every conversation turn and summary with a dual-tower dense retriever similar to [[dense-passage-retrieval|Dense Passage Retrieval]], indexes them with [[faiss|FAISS]] and searches them with the encoded current context; the updater, inspired by the Ebbinghaus forgetting curve, lets memories fade with elapsed time and strengthens those that are recalled (Zhong et al., 2023). MemoryBank works with closed and open models and was demonstrated in a companion chatbot, SiliconFriend (Zhong et al., 2023).
 - **Generative Agents** store a complete record of an agent's experiences in natural language, synthesise these memories over time into higher-level reflections and retrieve them to plan behaviour; ablations showed that observation, planning and reflection each contributed critically to believable behaviour (Park et al., 2023).
+- **A-Mem** follows the Zettelkasten method: each new memory becomes a note with a contextual description, keywords and tags, the system links it to related earlier notes, and new memories can change the descriptions and attributes of old ones, so the structure does not have to be fixed in advance (Xu et al., 2025).
 
 Provider [[apis|APIs]] offer memory as a tool: [[anthropic|Anthropic]]'s memory tool lets a model store and retrieve information across conversations in files that the developer controls ([[tool-calling|tool calling]]; Anthropic documentation).
 
@@ -122,6 +124,7 @@ LLM memory is a family of mechanisms, from knowledge in the weights and hashed n
 - Packer, C., Wooders, S., Lin, K., Fang, V., Patil, S. G., Stoica, I. & Gonzalez, J. E. (2023). *MemGPT: Towards LLMs as Operating Systems.* arXiv:2310.08560. [arXiv](https://arxiv.org/abs/2310.08560)
 - Zhong, W., Guo, L., Gao, Q., Ye, H. & Wang, Y. (2023). *MemoryBank: Enhancing Large Language Models with Long-Term Memory.* arXiv:2305.10250. [arXiv](https://arxiv.org/abs/2305.10250)
 - Park, J. S., O'Brien, J. C., Cai, C. J., Morris, M. R., Liang, P. & Bernstein, M. S. (2023). *Generative Agents: Interactive Simulacra of Human Behavior.* arXiv:2304.03442. [arXiv](https://arxiv.org/abs/2304.03442)
+- Xu, W. et al. (2025). *A-Mem: Agentic Memory for LLM Agents.* arXiv:2502.12110. [arXiv](https://arxiv.org/abs/2502.12110)
 - Anthropic (2026). *Tool use with Claude.* Claude Developer Platform documentation. [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 
 ## DE
@@ -167,6 +170,7 @@ Agenten speichern, was in früheren Sitzungen geschah, außerhalb des Modells un
 - **MemGPT** überträgt virtuelle Kontextverwaltung nach dem Vorbild hierarchischen Speichers in Betriebssystemen: Das LLM verwaltet Speicherebenen und verschiebt Daten zwischen schnellem und langsamem Speicher, Interrupts steuern den Ablauf, sodass es Dokumente weit über sein Kontextfenster hinaus analysieren und Gespräche über mehrere Sitzungen führen kann (Packer et al., 2023).
 - **MemoryBank** besteht aus einem Speicher, einem Retriever und einem Updater. Der Speicher enthält Gesprächsprotokolle mit Zeitstempeln, hierarchische Zusammenfassungen vergangener Ereignisse und ein sich entwickelndes Profil der Persönlichkeit der Nutzenden; der Retriever kodiert jede Gesprächsrunde und Zusammenfassung mit einem Dual-Tower-Dense-Retriever ähnlich [[dense-passage-retrieval|Dense Passage Retrieval]], indexiert sie mit [[faiss|FAISS]] und durchsucht sie mit dem kodierten aktuellen Kontext; der Updater lässt Erinnerungen nach dem Vorbild der Ebbinghaus'schen Vergessenskurve mit der Zeit verblassen und stärkt die abgerufenen (Zhong et al., 2023). MemoryBank funktioniert mit geschlossenen und offenen Modellen und wurde an einem Companion-Chatbot, SiliconFriend, gezeigt (Zhong et al., 2023).
 - **Generative Agents** speichern eine vollständige Aufzeichnung der Erlebnisse eines Agenten in natürlicher Sprache, fassen diese Erinnerungen mit der Zeit zu übergeordneten Reflexionen zusammen und rufen sie zur Verhaltensplanung ab; Ablationen zeigten, dass Beobachtung, Planung und Reflexion jeweils entscheidend zu glaubwürdigem Verhalten beitrugen (Park et al., 2023).
+- **A-Mem** folgt der Zettelkasten-Methode: Jede neue Erinnerung wird zu einer Notiz mit Kontextbeschreibung, Schlüsselwörtern und Tags, das System verknüpft sie mit verwandten älteren Notizen, und neue Erinnerungen können Beschreibungen und Attribute der alten ändern; die Struktur muss daher nicht vorab festgelegt werden (Xu et al., 2025).
 
 Anbieter-APIs bieten Gedächtnis als Tool an: Mit dem Memory Tool von [[anthropic|Anthropic]] speichert und liest ein Modell Informationen über Gespräche hinweg in Dateien, die die Entwicklerinnen und Entwickler kontrollieren ([[tool-calling|Tool Calling]]; Anthropic-Dokumentation).
 
@@ -226,4 +230,5 @@ Gedächtnis in LLMs ist eine Familie von Mechanismen, von Wissen in den Gewichte
 - Packer, C., Wooders, S., Lin, K., Fang, V., Patil, S. G., Stoica, I. & Gonzalez, J. E. (2023). *MemGPT: Towards LLMs as Operating Systems.* arXiv:2310.08560. [arXiv](https://arxiv.org/abs/2310.08560)
 - Zhong, W., Guo, L., Gao, Q., Ye, H. & Wang, Y. (2023). *MemoryBank: Enhancing Large Language Models with Long-Term Memory.* arXiv:2305.10250. [arXiv](https://arxiv.org/abs/2305.10250)
 - Park, J. S., O'Brien, J. C., Cai, C. J., Morris, M. R., Liang, P. & Bernstein, M. S. (2023). *Generative Agents: Interactive Simulacra of Human Behavior.* arXiv:2304.03442. [arXiv](https://arxiv.org/abs/2304.03442)
+- Xu, W. et al. (2025). *A-Mem: Agentic Memory for LLM Agents.* arXiv:2502.12110. [arXiv](https://arxiv.org/abs/2502.12110)
 - Anthropic (2026). *Tool use with Claude.* Claude Developer Platform documentation. [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)

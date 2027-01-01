@@ -8,6 +8,7 @@ sources:
 - https://arxiv.org/abs/1910.01108
 - https://arxiv.org/abs/1909.10351
 - https://arxiv.org/abs/2006.05525
+- https://doi.org/10.18653/2026.findings-emnlp.180
 ---
 
 ## EN
@@ -101,6 +102,11 @@ Knowledge distillation trains a small student on a large teacher's soft predicti
 - Jiao, X. et al. (2019). *TinyBERT: Distilling BERT for Natural Language Understanding.* Findings of EMNLP 2020. [arXiv:1909.10351](https://arxiv.org/abs/1909.10351)
 - Gou, J. et al. (2020). *Knowledge Distillation: A Survey.* IJCV 2021. [arXiv:2006.05525](https://arxiv.org/abs/2006.05525)
 
+### Updates
+
+#### 2026-12-28 — Distillation of vision-language models
+Vuong et al. survey distillation for vision-language models (VLMs), which earlier surveys treated only in passing. They sort methods by three questions: which knowledge is transferred (outputs, internal features or relations between examples), how much of the teacher is accessible (white-box, black-box, self-distillation or several teachers), and which structural mismatch has to be bridged (same architecture, different architectures, or a student that works in a different paradigm). The main difference from text-only distillation is that teacher and student each have their own visual encoder and projection, so they generally condition on different visual representations of the same image ([[multimodal-models|multimodal models]]; Vuong et al., 2026, [Findings of EMNLP 2026](https://doi.org/10.18653/2026.findings-emnlp.180)).
+
 ## DE
 
 > **Hinweis:** LLM-generierte Zusammenfassung auf Grundlage der angegebenen Quellen; sie kann unvollständig, veraltet oder falsch sein.
@@ -191,3 +197,8 @@ Knowledge Distillation trainiert einen kleinen Schüler auf den weichen Vorhersa
 - Sanh, V. et al. (2019). *DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter.* [arXiv:1910.01108](https://arxiv.org/abs/1910.01108)
 - Jiao, X. et al. (2019). *TinyBERT: Distilling BERT for Natural Language Understanding.* Findings of EMNLP 2020. [arXiv:1909.10351](https://arxiv.org/abs/1909.10351)
 - Gou, J. et al. (2020). *Knowledge Distillation: A Survey.* IJCV 2021. [arXiv:2006.05525](https://arxiv.org/abs/2006.05525)
+
+### Aktualisierungen
+
+#### 2026-12-28 — Distillation von Vision-Language-Modellen
+Vuong et al. geben einen Überblick über Distillation für Vision-Language-Modelle (VLMs), die frühere Übersichten nur am Rand behandelten. Sie ordnen die Verfahren nach drei Fragen: welches Wissen übertragen wird (Ausgaben, interne Merkmale oder Beziehungen zwischen Beispielen), wie weit der Lehrer zugänglich ist (White-Box, Black-Box, Self-Distillation oder mehrere Lehrer) und welcher strukturelle Unterschied zu überbrücken ist (gleiche Architektur, verschiedene Architekturen oder ein Schüler, der grundsätzlich anders arbeitet). Der wichtigste Unterschied zur reinen Textdistillation: Lehrer und Schüler haben jeweils einen eigenen visuellen Encoder mit eigener Projektion und stützen sich daher im Allgemeinen auf verschiedene visuelle Repräsentationen desselben Bildes ([[multimodal-models|multimodale Modelle]]; Vuong et al., 2026, [Findings of EMNLP 2026](https://doi.org/10.18653/2026.findings-emnlp.180)).

@@ -1,5 +1,5 @@
 version: 1
-note_sha256: 2890c133df48711029dcd583eab4a78ce839a93cbdec67f98663edff4954dd72
+note_sha256: 1cfe85d896df03e2b74a05620bbe52d51e755d7b0d6ae2064d4883749525a6c1
 extracted_by: qwen3:30b-a3b, reviewed by claude
 discusses:
 - propensity-score
@@ -12,6 +12,7 @@ discusses:
 - chain-of-thought-prompting
 - ab-testing
 - simpsons-paradox
+- causal-discovery
 relations:
 - from: propensity-score
   type: IS_EXAMPLE_OF

@@ -1,0 +1,31 @@
+version: 1
+note_sha256: '98de60efe071a665b1294643289c12808c818441051bf07b4341866134ab4e7a'
+extracted_by: claude (hand-labelled, 2027-01-01)
+discusses:
+- causal-inference
+- pc-algorithm
+- greedy-equivalence-search
+- lingam
+- notears
+- time-series-analysis
+relations:
+- from: pc-algorithm
+  type: IS_EXAMPLE_OF
+  to: causal-discovery
+  evidence: The PC algorithm starts with a graph in which every variable is connected to every other one
+- from: greedy-equivalence-search
+  type: IS_EXAMPLE_OF
+  to: causal-discovery
+  evidence: 'Greedy Equivalence Search (GES) works the other way round: it starts with an empty graph'
+- from: lingam
+  type: IS_EXAMPLE_OF
+  to: causal-discovery
+  evidence: LiNGAM assumes linear relations, non-Gaussian noise and no hidden common causes
+- from: notears
+  type: IS_EXAMPLE_OF
+  to: causal-discovery
+  evidence: so that standard numerical solvers can learn the structure (Zheng et al., 2018)
+- from: causal-discovery
+  type: COMPLEMENTS
+  to: causal-inference
+  evidence: Estimating the size of an effect once the structure is known is the task of causal inference

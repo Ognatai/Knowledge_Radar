@@ -1,7 +1,7 @@
 version: 1
-note_sha256: "b1d8b0bc09d3e1b3b23e4f5e492ce2b770fab5b69901c33f9e81dd186bea00b7"
+note_sha256: "3dc2d7c865b9534cd1cad678b575d47660f0e434397a43ac166060fa4d001be1"
 extracted_by: claude (hand-labelled gold standard)
-discusses: [large-language-models, toolformer, tool-calling, react, memgpt, reflexion, prompt-injection, multi-agent-systems, langchain-and-langgraph, humaneval, agentbench, swe-bench, context-window, llm-observability-and-tracing]
+discusses: [large-language-models, toolformer, tool-calling, react, memgpt, reflexion, prompt-injection, multi-agent-systems, langchain-and-langgraph, humaneval, agentbench, swe-bench, context-window, llm-observability-and-tracing, expel]
 relations:
   - from: agentic-ai
     type: BASED_ON
@@ -11,3 +11,7 @@ relations:
     type: IMPLEMENTS
     to: agentic-ai
     evidence: frameworks such as LangChain and LangGraph made them easier to build
+  - from: expel
+    type: IS_EXAMPLE_OF
+    to: agentic-ai
+    evidence: the agent collects successes and failures on training tasks

@@ -6,6 +6,7 @@ sources:
 - https://arxiv.org/abs/2210.03629
 - https://arxiv.org/abs/2302.04761
 - https://arxiv.org/abs/2303.11366
+- https://arxiv.org/abs/2308.10144
 - https://arxiv.org/abs/2308.11432
 - https://www.anthropic.com/engineering/building-effective-agents
 - https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
@@ -58,7 +59,7 @@ Agents keep state: completed steps, tool results, open tasks and errors. Short-t
 
 #### 5. Reflection and self-correction
 
-Reflexion agents reflect verbally on feedback and keep these reflections in an episodic memory for later attempts, reaching 91% pass@1 on the [[humaneval|HumanEval]] coding benchmark (Shinn et al., 2023). An evaluator, possibly another LLM, can check intermediate results and trigger a retry ([[llm-as-a-judge|LLM-as-a-Judge]]).
+Reflexion agents reflect verbally on feedback and keep these reflections in an episodic memory for later attempts, reaching 91% pass@1 on the [[humaneval|HumanEval]] coding benchmark (Shinn et al., 2023). ExpeL carries this across tasks: the agent collects successes and failures on training tasks, distils them into insights in natural language and recalls these insights and past successes on new tasks, without changing the model's weights (Zhao et al., 2023). An evaluator, possibly another LLM, can check intermediate results and trigger a retry ([[llm-as-a-judge|LLM-as-a-Judge]]).
 
 #### 6. Single-agent and multi-agent systems
 
@@ -110,6 +111,7 @@ An agent is an LLM that uses tools in a loop and decides its own next step; it p
 - Yao, S. et al. (2022). *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
 - Schick, T. et al. (2023). *Toolformer: Language Models Can Teach Themselves to Use Tools.* NeurIPS 2023. [arXiv:2302.04761](https://arxiv.org/abs/2302.04761)
 - Shinn, N. et al. (2023). *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS 2023. [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Zhao, A. et al. (2023). *ExpeL: LLM Agents Are Experiential Learners.* [arXiv:2308.10144](https://arxiv.org/abs/2308.10144)
 - Wang, L. et al. (2023). *A Survey on Large Language Model based Autonomous Agents.* Frontiers of Computer Science 2024. [arXiv:2308.11432](https://arxiv.org/abs/2308.11432)
 - Erik S. & Zhang, B. (2024). *Building effective agents.* Anthropic Engineering, 19 December 2024. [anthropic.com](https://www.anthropic.com/engineering/building-effective-agents)
 - Rajasekaran, P., Dixon, E., Ryan, C. & Hadfield, J. (2025). *Effective context engineering for AI agents.* Anthropic Engineering, 29 September 2025. [anthropic.com](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
@@ -161,7 +163,7 @@ Agenten führen einen Zustand: erledigte Schritte, Werkzeugergebnisse, offene Au
 
 #### 5. Reflexion und Selbstkorrektur
 
-Reflexion-Agenten reflektieren Rückmeldungen in Worten und halten diese Reflexionen in einem episodischen Gedächtnis für spätere Versuche fest; sie erreichten 91 % pass@1 im Coding-Benchmark [[humaneval|HumanEval]] (Shinn et al., 2023). Eine bewertende Instanz, etwa ein weiteres LLM, kann Zwischenergebnisse prüfen und einen neuen Versuch auslösen ([[llm-as-a-judge|LLM-as-a-Judge]]).
+Reflexion-Agenten reflektieren Rückmeldungen in Worten und halten diese Reflexionen in einem episodischen Gedächtnis für spätere Versuche fest; sie erreichten 91 % pass@1 im Coding-Benchmark [[humaneval|HumanEval]] (Shinn et al., 2023). ExpeL überträgt das auf andere Aufgaben: Der Agent sammelt Erfolge und Fehlschläge bei Trainingsaufgaben, verdichtet sie zu Erkenntnissen in natürlicher Sprache und ruft diese Erkenntnisse und frühere Erfolge bei neuen Aufgaben ab, ohne die Gewichte des Modells zu ändern (Zhao et al., 2023). Eine bewertende Instanz, etwa ein weiteres LLM, kann Zwischenergebnisse prüfen und einen neuen Versuch auslösen ([[llm-as-a-judge|LLM-as-a-Judge]]).
 
 #### 6. Einzel- und Multi-Agenten-Systeme
 
@@ -213,6 +215,7 @@ Ein Agent ist ein LLM, das Werkzeuge in einer Schleife nutzt und seinen nächste
 - Yao, S. et al. (2022). *ReAct: Synergizing Reasoning and Acting in Language Models.* ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
 - Schick, T. et al. (2023). *Toolformer: Language Models Can Teach Themselves to Use Tools.* NeurIPS 2023. [arXiv:2302.04761](https://arxiv.org/abs/2302.04761)
 - Shinn, N. et al. (2023). *Reflexion: Language Agents with Verbal Reinforcement Learning.* NeurIPS 2023. [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Zhao, A. et al. (2023). *ExpeL: LLM Agents Are Experiential Learners.* [arXiv:2308.10144](https://arxiv.org/abs/2308.10144)
 - Wang, L. et al. (2023). *A Survey on Large Language Model based Autonomous Agents.* Frontiers of Computer Science 2024. [arXiv:2308.11432](https://arxiv.org/abs/2308.11432)
 - Erik S. & Zhang, B. (2024). *Building effective agents.* Anthropic Engineering, 19 December 2024. [anthropic.com](https://www.anthropic.com/engineering/building-effective-agents)
 - Rajasekaran, P., Dixon, E., Ryan, C. & Hadfield, J. (2025). *Effective context engineering for AI agents.* Anthropic Engineering, 29 September 2025. [anthropic.com](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)

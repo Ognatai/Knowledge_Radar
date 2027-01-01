@@ -1,5 +1,5 @@
 version: 1
-note_sha256: fc883c38a55137909a993695d313be89229cc17803a115935809d4b5b4fd3791
+note_sha256: 3f984e0555437fc68bf93189a3ad08ae5b411f6093109c71cf53aa041108b059
 extracted_by: qwen3:30b-a3b, reviewed by claude
 discusses:
 - post-training-quantisation

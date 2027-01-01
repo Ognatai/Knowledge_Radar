@@ -1,0 +1,28 @@
+version: 1
+note_sha256: '3af7272d2f01b240f78c900e059182c6792d215ac597935507505fc475f8b8f0'
+extracted_by: claude (hand-labelled, 2027-01-01)
+discusses:
+- x3dh
+- pqxdh
+- double-ratchet
+- messaging-layer-security
+- apis
+- api-authentication
+- large-language-models
+relations:
+- from: x3dh
+  type: IMPLEMENTS
+  to: end-to-end-encryption
+  evidence: The following steps describe the published Signal protocols for two parties
+- from: double-ratchet
+  type: IMPLEMENTS
+  to: end-to-end-encryption
+  evidence: followed by keys that change with every message, so that a stolen key exposes as little as possible
+- from: messaging-layer-security
+  type: IMPLEMENTS
+  to: end-to-end-encryption
+  evidence: the published Signal protocols for two parties and the Messaging Layer Security (MLS) standard for groups
+- from: pqxdh
+  type: BASED_ON
+  to: x3dh
+  evidence: Its successor PQXDH adds a post-quantum key encapsulation mechanism

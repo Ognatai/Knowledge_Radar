@@ -11,6 +11,8 @@ sources:
 - https://arxiv.org/abs/2210.17323
 - https://arxiv.org/abs/2306.00978
 - https://arxiv.org/abs/2305.14314
+- https://arxiv.org/abs/2612.41241
+- https://arxiv.org/abs/2612.37417
 ---
 
 ## EN
@@ -112,6 +114,11 @@ Quantisation stores models with fewer bits to save memory and time; post-trainin
 - Lin, J. et al. (2023). *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024. [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
 - Dettmers, T. et al. (2023). *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. [arXiv:2305.14314](https://arxiv.org/abs/2305.14314)
 
+### Updates
+
+#### 2026-12-28 — Learned levels at 2 bits
+At 2 bits, each group of weights has only four values available, and an evenly spaced grid becomes a serious restriction. Two preprints therefore learn the values (a codebook) instead. DuetQ optimises the codebook and the assignment of weights to it jointly; on three models with 1 to 14 billion parameters it lowered WikiText-2 perplexity by 8.5–21.7% against the strongest baseline at 2 bits per weight and per-channel quantisation (Gu et al., 2026, [arXiv:2612.41241](https://arxiv.org/abs/2612.41241)). 2PTC addresses a mismatch in methods such as GPTQ: the codebook is fitted to the original weights, but error compensation shifts the weights before they are rounded. It runs the method once, refits the codebook to the shifted weights and runs it again, which lowered 2-bit perplexity by 15.5% on average with GPTQ, at the cost of one additional offline pass and with unchanged inference (Ramos et al., 2026, [arXiv:2612.37417](https://arxiv.org/abs/2612.37417)). A clear gap to the unquantised model remains: for Llama-2-70B, 2PTC reached a perplexity of 5.19 at best, against 3.32 in FP16.
+
 ## DE
 
 > **Hinweis:** LLM-generierte Zusammenfassung auf Grundlage der angegebenen Quellen; sie kann unvollständig, veraltet oder falsch sein.
@@ -210,3 +217,8 @@ Quantisierung speichert Modelle mit weniger Bits, um Speicher und Zeit zu sparen
 - Frantar, E. et al. (2022). *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* ICLR 2023. [arXiv:2210.17323](https://arxiv.org/abs/2210.17323)
 - Lin, J. et al. (2023). *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* MLSys 2024. [arXiv:2306.00978](https://arxiv.org/abs/2306.00978)
 - Dettmers, T. et al. (2023). *QLoRA: Efficient Finetuning of Quantized LLMs.* NeurIPS 2023. [arXiv:2305.14314](https://arxiv.org/abs/2305.14314)
+
+### Aktualisierungen
+
+#### 2026-12-28 — Gelernte Stufen bei 2 Bit
+Bei 2 Bit stehen jeder Gruppe von Gewichten nur vier Werte zur Verfügung, und ein gleichmäßiges Raster wird zur ernsten Einschränkung. Zwei Preprints lernen die Werte (ein Codebook) deshalb. DuetQ optimiert das Codebook und die Zuordnung der Gewichte gemeinsam; bei drei Modellen mit 1 bis 14 Milliarden Parametern sank die Perplexity auf WikiText-2 gegenüber der jeweils stärksten Baseline um 8,5–21,7 %, bei 2 Bit je Gewicht und Quantisierung je Kanal (Gu et al., 2026, [arXiv:2612.41241](https://arxiv.org/abs/2612.41241)). 2PTC behebt eine Unstimmigkeit in Verfahren wie GPTQ: Das Codebook wird an die ursprünglichen Gewichte angepasst, die Fehlerkompensation verschiebt die Gewichte aber, bevor sie gerundet werden. 2PTC führt das Verfahren einmal aus, passt das Codebook an die verschobenen Gewichte an und wiederholt den Lauf; das senkte die Perplexity bei 2 Bit mit GPTQ um durchschnittlich 15,5 %, bei einem zusätzlichen Offline-Durchlauf und unveränderter Inferenz (Ramos et al., 2026, [arXiv:2612.37417](https://arxiv.org/abs/2612.37417)). Ein deutlicher Abstand zum nicht quantisierten Modell bleibt: Für Llama-2-70B erreichte 2PTC bestenfalls eine Perplexity von 5,19 gegenüber 3,32 in FP16.
